@@ -232,3 +232,4 @@ Lab1/data/
 
 # Report maintained locally; excluded from the remote repository.
 /Lab1/report/
+/Lab1/*.pdf
