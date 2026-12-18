@@ -233,3 +233,7 @@ Lab1/data/
 
 # Report maintained locally; excluded from the remote repository.
 /Lab1/report/
+/Lab2/report/
+
+# Preserve the Lab 2 run log.
+!Lab2/artifacts/**/*.log

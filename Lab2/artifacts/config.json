@@ -1,0 +1,112 @@
+{
+  "exercise": "all",
+  "device": "all",
+  "output_dir": "/autofs/unitytravail/travail/mdzislam/assignments/AdvTopicsLabs/Lab2/artifacts",
+  "download": false,
+  "baseline": "/autofs/unitytravail/travail/mdzislam/assignments/AdvTopicsLabs/Lab1/artifacts/baseline/best_model_params.pt",
+  "split": "/autofs/unitytravail/travail/mdzislam/assignments/AdvTopicsLabs/Lab1/artifacts/baseline/train_val_split.pt",
+  "data_dir": "/autofs/unitytravail/travail/mdzislam/assignments/AdvTopicsLabs/Lab1/data",
+  "seed": 42,
+  "eval_batch_size": 128,
+  "batch_sizes": [
+    1,
+    128
+  ],
+  "cpu_threads": 24,
+  "min_run_time": 2.0,
+  "warmup": 10,
+  "skip_resnet": false,
+  "resnet_size": 224,
+  "resnet_batch_sizes": [
+    1,
+    32
+  ],
+  "memory_batch_sizes": [
+    1,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "layer": "features.14",
+  "devices": [
+    "cuda",
+    "cpu"
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "device": "NVIDIA RTX 4000 Ada Generation",
+    "packages": {
+      "numpy": "2.2.4",
+      "pillow": "12.3.0",
+      "torchmetrics": "1.9.0",
+      "matplotlib": "3.10.1"
+    },
+    "source_sha256": {
+      "model.py": "6bbc3d09bb812981538e1035eff7e5755f60a8538a5a80ae8f92e8449de4143a",
+      "train.py": "995ee80b3d3437a96c09c1af75fe63cf60cc769117278b51f6d85884d91d8edd",
+      "pruning.py": "e3bd2887e91365ecdc3337633aebb56fbe3c55a4ea8fbdc210e759e318b30613"
+    }
+  },
+  "hardware": {
+    "platform": "Linux-7.3.4+deb13-amd64-x86_64-with-glibc2.41",
+    "cpu_threads_used": 24,
+    "logical_cpus": 24,
+    "torch_cpu_capability": "AVX2",
+    "cpu_model": "Intel(R) Core(TM) Ultra 9 285",
+    "cpu_flags": {
+      "avx2": true,
+      "f16c": true,
+      "avx_vnni": true,
+      "avx512f": false,
+      "avx512_bf16": false,
+      "avx512_fp16": false,
+      "amx_tile": false,
+      "amx_bf16": false,
+      "amx_fp16": false,
+      "avx_ne_convert": false,
+      "avx_vnni_int8": false
+    },
+    "cpu_flags_note": "/proc/cpuinfo may omit newer flags such as avx_ne_convert; the oneDNN ISA below is what the kernels actually use.",
+    "onednn": {
+      "isa": "Intel AVX2 with Intel DL Boost, float16 and bfloat16 support",
+      "bf16_convolution_kernel": "brg_conv_fwd:avx2_vnni_2"
+    },
+    "mkldnn_bf16_supported": true,
+    "mkldnn_fp16_supported": true,
+    "gpu": "NVIDIA RTX 4000 Ada Generation",
+    "gpu_memory_gb": 21.068382208,
+    "gpu_capability": "8.9",
+    "gpu_bf16_supported": true,
+    "cudnn": 92400,
+    "cudnn_allow_tf32": true,
+    "matmul_allow_tf32": false
+  },
+  "baseline_check": {
+    "device": "cuda",
+    "validation": {
+      "loss": 1.0784539737701415,
+      "accuracy": 0.7361
+    },
+    "test": {
+      "loss": 1.061901381111145,
+      "accuracy": 0.7323
+    },
+    "expected": {
+      "validation": 0.7361,
+      "test": 0.7323
+    },
+    "reproduced": true
+  },
+  "checkpoint_sha256": "d1d2732a9b3d7253dabfcfa9fdc063b5b82abdd6591b6040cb6cb489edb08b96",
+  "split_sha256": "4c07845bd99c4b3c5a32247d7dc8a48a0ae028038115c0488ac5dc6f2af6f445",
+  "quantization_py_sha256": "9e8d90edadd8805b2d8867b881d88e3c746c26b30869744cd0a87516399f6dcd",
+  "accuracy_settings": "Lab 1 seed_everything: deterministic algorithms, cudnn.benchmark off",
+  "latency_settings": "torch.utils.benchmark.Timer.blocked_autorange median under torch.inference_mode, model.eval(), deterministic algorithms off, cudnn.benchmark on, explicit warm-up before timing",
+  "compile": "torch.compile(model, mode=\"max-autotune\", fullgraph=True), torch._dynamo.reset() before every configuration"
+}
