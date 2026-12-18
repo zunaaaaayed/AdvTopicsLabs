@@ -1,0 +1,83 @@
+The goal is to implement two methods for semi-supervised learning based on the MixMatch approach (Exercise 2) and a distance-based learning approach (Exercise 3). Similar to the previous labs, we will be using the Cifar-100 dataset in 2 different configurations: using 25% and 50% of the original labels, while the rest will be unlabelled and used for the semi-supervision. To fairly compare these methods, you'll have to build one baseline for each configuration (exercises 0 and 2)
+
+Recommendations:
+
+For each configuration, the same subsets of data must be used to train the baseline and the methods for each exercise.
+For fair comparison, the test set will be kept untouched, and the same will be used to evaluate all models.
+When building the sub-set, it is recommended to keep the data balanced as in the original dataset. This can be done by randomly sampling the data for each class separately.
+The architecture from previous labs can be reused if the model with the full data was around 60% accuracy. Otherwise, it is advised to use a better model.
+When doing semi-supervised learning, always initialize the models with the baseline ( the model trained using supervision on the same data).
+ 
+Exercise 0: building baselines
+Build a class to construct the dataset for each configuration. Then, for each configuration, train a baseline model using only the retained labelled data. For a full comparison, also train a model using all data (100% ratio - supervised learning).
+
+[Question 1] Draw the accuracy / retained label ratio curve. Conclude on the importance of labelled data. Which model would you keep, and why?
+
+Exercise 1: semi-supervised learning with MixMatch
+Implement the MixMatch method as illustrated in the course. As a reminder, you must create a batch composed of (1) labelled data, (2) unlabelled data with pseudo-labels. To generate the pseudo-labels of a given image, you must apply data augmentation to generate K different images, do the K forward passes of the network to get their labels, and average their labels. Then, you produce an augmented image using the MixUp algorithm between labelled data and pseudo-labelled data. The lambda parameters should be high enough so that the generated samples are closer to the labelled data.
+
+As a starter, try K = 5 and lambda uniformly sampled between 0.7 and 0.95.
+
+Warning: When doing the training, be sure to only back-propagate the loss on the network after the MixUp. More precisely, the generated pseudo-labels should be used as fixed labels, so no gradient should be generated for the K forward passes.
+
+[Question 1] Run the MixMatch algorithm for the 2 previous configurations, and draw the accuracy / retained label ratio curve. How does it compare to the baseline? Which model would you keep and why?
+
+Exercise 2: distance-based learning
+Modify the architecture of the previous model by removing the classification part. Add a linear layer with 512 output dimension and an L2 normalization.
+
+To train a distance-based network, you can use the files provided alongside this exercise:
+
+Contrastive loss is implemented using either cosine similarity (i.e., dot product). The loss expect a batch of size N x 512 and labels of size N x 1 (works also with N). Default margins are 0.8 for the positive pairs, and 0.5 for the negative pairs.
+A M-N Sampler that generate batches composed of M classes and N samples per class. To use the class, set the batch_sampler parameter in the Dataloader for the training set :
+
+DataLoader(self.train_set, batch_sampler=MNSampler(step_per_epoch=step_per_epoch,
+                                                                  data_labels=self.train_set.targets.copy(),
+                                                                  sample_per_cls=sample_per_cls,
+                                                                  cls_per_batch=cls_per_batch))
+
+You can use the number of active pairs as a batch metric (see active_pairs in metrics.py) to check if the training is going well
+recall_at is a metric to evaluate performances of the learned embedding on the validation set.
+Note : Recall at K (R@K) is a metric used for distance-based learning. For a given set of queries (here : all the validation images), it computes all pairwise distances between the queries and a collection set (here: all the validation images - except the queries themselves) and rank the images from the most similar to the least similar (here : decreasing order). If, among the top-k best ranked elements, there is at least 1 correct sample (i.e., from the same class as the query) then the query receive a score of 1, and 0 otherwise. R@K is averaged over all queries.
+
+You can use the following evaluation code in your script :
+
+recall_fn = lambda e, l: recall_at(1, e, l)
+
+...
+
+embeddings = torch.zeros((len(dataset.test_set), embedding_dim), dtype=torch.float32, device=device)
+labels = torch.zeros((len(dataset.test_set),), dtype=torch.int64, device=device)
+for step, (inp, out) in enumerate(valid_loader):
+    with torch.no_grad():
+        inp = inp.to(device)
+        out = out.to(device)
+
+        y = baseline.forward(inp)
+        embeddings[idx:idx+inp.size(0), :] = y
+        labels[idx:idx+inp.size(0)] = out
+        idx += inp.size(0)
+
+        loss = loss_fn(y, out)
+
+        val_loss += loss.item()
+
+    print(f"\r{step+1:03d}/{len(valid_loader):03d}: loss (val) = {val_loss/(step+1):.4f}", end="")
+
+val_recall = recall_fn(embeddings, labels).item() * 100
+print(f" Recall@1 = {val_recall:.2f}")
+
+[Question 1] Pre-train a distance-based network for each configuration, using only the labelled data for the 2 configurations, as well as the full dataset. Using a k-NN classifier (cross-validate the value of K), draw the accuracy-retained label ratio curve. How does this model compare to a standard classification model?
+
+Exercise 3: distance-based semi-supervised learning
+For each configuration, fine-tune the corresponding pre-trained model by generating pseudo labels for unlabelled samples. The simplest way is to build another batch_sampler that will select only the "valid" pseudo-labels when a new epoch starts:
+
+All unlabelled and labelled data are passed through the network to get their corresponding embedding
+Only unlabelled samples with a similarity higher than 0.8 with a labelled data are kept for the eppoch
+A training step sample from both labelled and unlabelled sets, and do the forward pass and compute the loss on the concatenation of both.
+[Question 1] Train the model for the 2 configurations, and draw the accuracy / retained label ratio curve. How does it compare to the baseline and the MixMatch approaches? Which model would you keep and why?
+
+Bonus Exercise: clustering-based approach
+Instead of only relying on the closest labelled, we will compute pseudo-labels for each unlabelled sample at the beginning of an epoch using a clustering method. Use a K-means algorithm to produce the pseudo-labels.
+
+[Question 1] Using 𝐾=100
+ as the number of clusters, train a model for the 2 configurations. How does it compare to the previous methods?

@@ -1,0 +1,4 @@
+method,ratio,labelled,unlabelled,best_epoch,val_accuracy,test_accuracy,train_seconds,source
+supervised,0.25,10002,29998,168,0.5657,0.5673,300.5257478550002,
+supervised,0.5,19998,20002,192,0.6635,0.6606,516.9209727060006,
+supervised,1.0,40000,0,,0.7361,0.7323,,"Lab 1 baseline (same recipe, 200 epochs, 40,000 labels)"

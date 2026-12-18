@@ -1,0 +1,42 @@
+[
+  {
+    "method": "mixmatch",
+    "ratio": 0.25,
+    "labelled": 10002,
+    "unlabelled": 29998,
+    "best_epoch": 0,
+    "val_accuracy": 0.5657,
+    "test_accuracy": 0.5673,
+    "train_seconds": 835.0796408780006
+  },
+  {
+    "method": "mixup_control",
+    "ratio": 0.25,
+    "labelled": 10002,
+    "unlabelled": 29998,
+    "best_epoch": 0,
+    "val_accuracy": 0.5657,
+    "test_accuracy": 0.5673,
+    "train_seconds": 470.24641766700006
+  },
+  {
+    "method": "mixmatch",
+    "ratio": 0.5,
+    "labelled": 19998,
+    "unlabelled": 20002,
+    "best_epoch": 0,
+    "val_accuracy": 0.6635,
+    "test_accuracy": 0.6606,
+    "train_seconds": 1254.463729655
+  },
+  {
+    "method": "mixup_control",
+    "ratio": 0.5,
+    "labelled": 19998,
+    "unlabelled": 20002,
+    "best_epoch": 0,
+    "val_accuracy": 0.6635,
+    "test_accuracy": 0.6606,
+    "train_seconds": 554.2112187429993
+  }
+]

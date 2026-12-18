@@ -1,0 +1,33 @@
+[
+  {
+    "method": "supervised",
+    "ratio": 0.25,
+    "labelled": 10002,
+    "unlabelled": 29998,
+    "best_epoch": 168,
+    "val_accuracy": 0.5657,
+    "test_accuracy": 0.5673,
+    "train_seconds": 300.5257478550002
+  },
+  {
+    "method": "supervised",
+    "ratio": 0.5,
+    "labelled": 19998,
+    "unlabelled": 20002,
+    "best_epoch": 192,
+    "val_accuracy": 0.6635,
+    "test_accuracy": 0.6606,
+    "train_seconds": 516.9209727060006
+  },
+  {
+    "method": "supervised",
+    "ratio": 1.0,
+    "labelled": 40000,
+    "unlabelled": 0,
+    "best_epoch": null,
+    "val_accuracy": 0.7361,
+    "test_accuracy": 0.7323,
+    "train_seconds": null,
+    "source": "Lab 1 baseline (same recipe, 200 epochs, 40,000 labels)"
+  }
+]

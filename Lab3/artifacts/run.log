@@ -1,0 +1,1285 @@
+baseline 25% epoch 1/200 loss 4.2220 val 0.0794
+baseline 25% epoch 2/200 loss 3.8054 val 0.0854
+baseline 25% epoch 3/200 loss 3.5553 val 0.1473
+baseline 25% epoch 4/200 loss 3.3138 val 0.1826
+baseline 25% epoch 5/200 loss 3.0926 val 0.2045
+baseline 25% epoch 6/200 loss 2.9030 val 0.2217
+baseline 25% epoch 7/200 loss 2.7237 val 0.2111
+baseline 25% epoch 8/200 loss 2.5794 val 0.2724
+baseline 25% epoch 9/200 loss 2.4681 val 0.2735
+baseline 25% epoch 10/200 loss 2.3356 val 0.2667
+baseline 25% epoch 11/200 loss 2.2107 val 0.3283
+baseline 25% epoch 12/200 loss 2.0753 val 0.3164
+baseline 25% epoch 13/200 loss 1.9536 val 0.3038
+baseline 25% epoch 14/200 loss 1.8688 val 0.2941
+baseline 25% epoch 15/200 loss 1.7988 val 0.3051
+baseline 25% epoch 16/200 loss 1.6973 val 0.3383
+baseline 25% epoch 17/200 loss 1.5608 val 0.3658
+baseline 25% epoch 18/200 loss 1.4927 val 0.2735
+baseline 25% epoch 19/200 loss 1.4607 val 0.3673
+baseline 25% epoch 20/200 loss 1.3344 val 0.3711
+baseline 25% epoch 21/200 loss 1.2859 val 0.3120
+baseline 25% epoch 22/200 loss 1.2229 val 0.3910
+baseline 25% epoch 23/200 loss 1.1183 val 0.3673
+baseline 25% epoch 24/200 loss 1.0706 val 0.3930
+baseline 25% epoch 25/200 loss 1.0493 val 0.3870
+baseline 25% epoch 26/200 loss 0.9680 val 0.3877
+baseline 25% epoch 27/200 loss 0.9304 val 0.4152
+baseline 25% epoch 28/200 loss 0.8966 val 0.3952
+baseline 25% epoch 29/200 loss 0.7883 val 0.4256
+baseline 25% epoch 30/200 loss 0.7507 val 0.4128
+baseline 25% epoch 31/200 loss 0.8106 val 0.4134
+baseline 25% epoch 32/200 loss 0.7305 val 0.4283
+baseline 25% epoch 33/200 loss 0.6877 val 0.4296
+baseline 25% epoch 34/200 loss 0.6289 val 0.4028
+baseline 25% epoch 35/200 loss 0.6121 val 0.3941
+baseline 25% epoch 36/200 loss 0.5389 val 0.3616
+baseline 25% epoch 37/200 loss 0.5117 val 0.4352
+baseline 25% epoch 38/200 loss 0.5245 val 0.4206
+baseline 25% epoch 39/200 loss 0.5356 val 0.4203
+baseline 25% epoch 40/200 loss 0.5126 val 0.4332
+baseline 25% epoch 41/200 loss 0.4642 val 0.4222
+baseline 25% epoch 42/200 loss 0.4472 val 0.4259
+baseline 25% epoch 43/200 loss 0.4079 val 0.4227
+baseline 25% epoch 44/200 loss 0.4004 val 0.4184
+baseline 25% epoch 45/200 loss 0.4057 val 0.4018
+baseline 25% epoch 46/200 loss 0.4369 val 0.4022
+baseline 25% epoch 47/200 loss 0.4107 val 0.4664
+baseline 25% epoch 48/200 loss 0.3198 val 0.4300
+baseline 25% epoch 49/200 loss 0.3298 val 0.4248
+baseline 25% epoch 50/200 loss 0.3046 val 0.4309
+baseline 25% epoch 51/200 loss 0.3431 val 0.4377
+baseline 25% epoch 52/200 loss 0.3674 val 0.4050
+baseline 25% epoch 53/200 loss 0.3660 val 0.4406
+baseline 25% epoch 54/200 loss 0.3072 val 0.4423
+baseline 25% epoch 55/200 loss 0.3234 val 0.4416
+baseline 25% epoch 56/200 loss 0.2375 val 0.4658
+baseline 25% epoch 57/200 loss 0.2462 val 0.4308
+baseline 25% epoch 58/200 loss 0.1976 val 0.4411
+baseline 25% epoch 59/200 loss 0.1754 val 0.4564
+baseline 25% epoch 60/200 loss 0.2173 val 0.4688
+baseline 25% epoch 61/200 loss 0.3188 val 0.4225
+baseline 25% epoch 62/200 loss 0.2768 val 0.4576
+baseline 25% epoch 63/200 loss 0.3283 val 0.4471
+baseline 25% epoch 64/200 loss 0.3183 val 0.4159
+baseline 25% epoch 65/200 loss 0.2702 val 0.4344
+baseline 25% epoch 66/200 loss 0.2325 val 0.4531
+baseline 25% epoch 67/200 loss 0.1924 val 0.4587
+baseline 25% epoch 68/200 loss 0.2005 val 0.4532
+baseline 25% epoch 69/200 loss 0.1369 val 0.4855
+baseline 25% epoch 70/200 loss 0.1872 val 0.4028
+baseline 25% epoch 71/200 loss 0.2645 val 0.4441
+baseline 25% epoch 72/200 loss 0.2619 val 0.4390
+baseline 25% epoch 73/200 loss 0.2251 val 0.4852
+baseline 25% epoch 74/200 loss 0.2684 val 0.4497
+baseline 25% epoch 75/200 loss 0.2322 val 0.4672
+baseline 25% epoch 76/200 loss 0.1593 val 0.4904
+baseline 25% epoch 77/200 loss 0.1076 val 0.4898
+baseline 25% epoch 78/200 loss 0.1169 val 0.4811
+baseline 25% epoch 79/200 loss 0.1040 val 0.4989
+baseline 25% epoch 80/200 loss 0.0634 val 0.5043
+baseline 25% epoch 81/200 loss 0.0530 val 0.5225
+baseline 25% epoch 82/200 loss 0.0339 val 0.5212
+baseline 25% epoch 83/200 loss 0.0417 val 0.5252
+baseline 25% epoch 84/200 loss 0.0721 val 0.5033
+baseline 25% epoch 85/200 loss 0.0769 val 0.5028
+baseline 25% epoch 86/200 loss 0.0624 val 0.5135
+baseline 25% epoch 87/200 loss 0.0460 val 0.5210
+baseline 25% epoch 88/200 loss 0.0328 val 0.5316
+baseline 25% epoch 89/200 loss 0.0422 val 0.5245
+baseline 25% epoch 90/200 loss 0.0370 val 0.5272
+baseline 25% epoch 91/200 loss 0.0294 val 0.5230
+baseline 25% epoch 92/200 loss 0.0375 val 0.5161
+baseline 25% epoch 93/200 loss 0.0340 val 0.5287
+baseline 25% epoch 94/200 loss 0.0382 val 0.5265
+baseline 25% epoch 95/200 loss 0.0427 val 0.5223
+baseline 25% epoch 96/200 loss 0.0663 val 0.4900
+baseline 25% epoch 97/200 loss 0.0558 val 0.5106
+baseline 25% epoch 98/200 loss 0.0574 val 0.4773
+baseline 25% epoch 99/200 loss 0.1116 val 0.4108
+baseline 25% epoch 100/200 loss 0.3121 val 0.3768
+baseline 25% epoch 101/200 loss 0.6501 val 0.3728
+baseline 25% epoch 102/200 loss 0.5057 val 0.4129
+baseline 25% epoch 103/200 loss 0.3280 val 0.4563
+baseline 25% epoch 104/200 loss 0.2288 val 0.4614
+baseline 25% epoch 105/200 loss 0.2221 val 0.4722
+baseline 25% epoch 106/200 loss 0.1804 val 0.4730
+baseline 25% epoch 107/200 loss 0.0989 val 0.4920
+baseline 25% epoch 108/200 loss 0.0882 val 0.4988
+baseline 25% epoch 109/200 loss 0.0557 val 0.5181
+baseline 25% epoch 110/200 loss 0.0358 val 0.5301
+baseline 25% epoch 111/200 loss 0.0328 val 0.5335
+baseline 25% epoch 112/200 loss 0.0298 val 0.5334
+baseline 25% epoch 113/200 loss 0.0216 val 0.5346
+baseline 25% epoch 114/200 loss 0.0252 val 0.5436
+baseline 25% epoch 115/200 loss 0.0211 val 0.5413
+baseline 25% epoch 116/200 loss 0.0142 val 0.5454
+baseline 25% epoch 117/200 loss 0.0175 val 0.5428
+baseline 25% epoch 118/200 loss 0.0176 val 0.5477
+baseline 25% epoch 119/200 loss 0.0328 val 0.5399
+baseline 25% epoch 120/200 loss 0.0133 val 0.5513
+baseline 25% epoch 121/200 loss 0.0121 val 0.5516
+baseline 25% epoch 122/200 loss 0.0170 val 0.5490
+baseline 25% epoch 123/200 loss 0.0156 val 0.5463
+baseline 25% epoch 124/200 loss 0.0356 val 0.5460
+baseline 25% epoch 125/200 loss 0.0177 val 0.5432
+baseline 25% epoch 126/200 loss 0.0216 val 0.5503
+baseline 25% epoch 127/200 loss 0.0130 val 0.5504
+baseline 25% epoch 128/200 loss 0.0167 val 0.5473
+baseline 25% epoch 129/200 loss 0.0246 val 0.5442
+baseline 25% epoch 130/200 loss 0.0156 val 0.5501
+baseline 25% epoch 131/200 loss 0.0199 val 0.5508
+baseline 25% epoch 132/200 loss 0.0169 val 0.5496
+baseline 25% epoch 133/200 loss 0.0158 val 0.5515
+baseline 25% epoch 134/200 loss 0.0120 val 0.5508
+baseline 25% epoch 135/200 loss 0.0115 val 0.5549
+baseline 25% epoch 136/200 loss 0.0124 val 0.5533
+baseline 25% epoch 137/200 loss 0.0148 val 0.5537
+baseline 25% epoch 138/200 loss 0.0164 val 0.5517
+baseline 25% epoch 139/200 loss 0.0147 val 0.5549
+baseline 25% epoch 140/200 loss 0.0139 val 0.5556
+baseline 25% epoch 141/200 loss 0.0113 val 0.5575
+baseline 25% epoch 142/200 loss 0.0108 val 0.5579
+baseline 25% epoch 143/200 loss 0.0112 val 0.5590
+baseline 25% epoch 144/200 loss 0.0107 val 0.5595
+baseline 25% epoch 145/200 loss 0.0106 val 0.5580
+baseline 25% epoch 146/200 loss 0.0108 val 0.5571
+baseline 25% epoch 147/200 loss 0.0106 val 0.5553
+baseline 25% epoch 148/200 loss 0.0110 val 0.5563
+baseline 25% epoch 149/200 loss 0.0105 val 0.5599
+baseline 25% epoch 150/200 loss 0.0104 val 0.5595
+baseline 25% epoch 151/200 loss 0.0110 val 0.5623
+baseline 25% epoch 152/200 loss 0.0116 val 0.5591
+baseline 25% epoch 153/200 loss 0.0111 val 0.5612
+baseline 25% epoch 154/200 loss 0.0114 val 0.5635
+baseline 25% epoch 155/200 loss 0.0108 val 0.5621
+baseline 25% epoch 156/200 loss 0.0118 val 0.5618
+baseline 25% epoch 157/200 loss 0.0114 val 0.5613
+baseline 25% epoch 158/200 loss 0.0111 val 0.5595
+baseline 25% epoch 159/200 loss 0.0115 val 0.5629
+baseline 25% epoch 160/200 loss 0.0103 val 0.5626
+baseline 25% epoch 161/200 loss 0.0103 val 0.5624
+baseline 25% epoch 162/200 loss 0.0105 val 0.5613
+baseline 25% epoch 163/200 loss 0.0104 val 0.5626
+baseline 25% epoch 164/200 loss 0.0101 val 0.5619
+baseline 25% epoch 165/200 loss 0.0106 val 0.5611
+baseline 25% epoch 166/200 loss 0.0105 val 0.5637
+baseline 25% epoch 167/200 loss 0.0104 val 0.5631
+baseline 25% epoch 168/200 loss 0.0115 val 0.5657
+baseline 25% epoch 169/200 loss 0.0108 val 0.5636
+baseline 25% epoch 170/200 loss 0.0103 val 0.5626
+baseline 25% epoch 171/200 loss 0.0102 val 0.5634
+baseline 25% epoch 172/200 loss 0.0101 val 0.5627
+baseline 25% epoch 173/200 loss 0.0099 val 0.5617
+baseline 25% epoch 174/200 loss 0.0101 val 0.5633
+baseline 25% epoch 175/200 loss 0.0101 val 0.5593
+baseline 25% epoch 176/200 loss 0.0098 val 0.5629
+baseline 25% epoch 177/200 loss 0.0099 val 0.5618
+baseline 25% epoch 178/200 loss 0.0102 val 0.5625
+baseline 25% epoch 179/200 loss 0.0098 val 0.5629
+baseline 25% epoch 180/200 loss 0.0101 val 0.5607
+baseline 25% epoch 181/200 loss 0.0098 val 0.5622
+baseline 25% epoch 182/200 loss 0.0099 val 0.5600
+baseline 25% epoch 183/200 loss 0.0102 val 0.5599
+baseline 25% epoch 184/200 loss 0.0100 val 0.5624
+baseline 25% epoch 185/200 loss 0.0104 val 0.5629
+baseline 25% epoch 186/200 loss 0.0102 val 0.5614
+baseline 25% epoch 187/200 loss 0.0099 val 0.5604
+baseline 25% epoch 188/200 loss 0.0100 val 0.5617
+baseline 25% epoch 189/200 loss 0.0100 val 0.5637
+baseline 25% epoch 190/200 loss 0.0100 val 0.5627
+baseline 25% epoch 191/200 loss 0.0099 val 0.5633
+baseline 25% epoch 192/200 loss 0.0102 val 0.5632
+baseline 25% epoch 193/200 loss 0.0103 val 0.5627
+baseline 25% epoch 194/200 loss 0.0098 val 0.5634
+baseline 25% epoch 195/200 loss 0.0096 val 0.5628
+baseline 25% epoch 196/200 loss 0.0100 val 0.5627
+baseline 25% epoch 197/200 loss 0.0099 val 0.5640
+baseline 25% epoch 198/200 loss 0.0097 val 0.5640
+baseline 25% epoch 199/200 loss 0.0097 val 0.5633
+baseline 25% epoch 200/200 loss 0.0098 val 0.5645
+baseline 50% epoch 1/200 loss 4.0020 val 0.0863
+baseline 50% epoch 2/200 loss 3.5035 val 0.1689
+baseline 50% epoch 3/200 loss 3.1182 val 0.1673
+baseline 50% epoch 4/200 loss 2.7878 val 0.2649
+baseline 50% epoch 5/200 loss 2.5265 val 0.2860
+baseline 50% epoch 6/200 loss 2.3288 val 0.2928
+baseline 50% epoch 7/200 loss 2.1581 val 0.3464
+baseline 50% epoch 8/200 loss 2.0100 val 0.3189
+baseline 50% epoch 9/200 loss 1.8826 val 0.4091
+baseline 50% epoch 10/200 loss 1.7611 val 0.4280
+baseline 50% epoch 11/200 loss 1.6954 val 0.3844
+baseline 50% epoch 12/200 loss 1.5857 val 0.4076
+baseline 50% epoch 13/200 loss 1.5137 val 0.4584
+baseline 50% epoch 14/200 loss 1.4599 val 0.4245
+baseline 50% epoch 15/200 loss 1.3695 val 0.4245
+baseline 50% epoch 16/200 loss 1.3184 val 0.4751
+baseline 50% epoch 17/200 loss 1.2995 val 0.4050
+baseline 50% epoch 18/200 loss 1.2331 val 0.4584
+baseline 50% epoch 19/200 loss 1.1710 val 0.4511
+baseline 50% epoch 20/200 loss 1.1364 val 0.4533
+baseline 50% epoch 21/200 loss 1.1014 val 0.4269
+baseline 50% epoch 22/200 loss 1.0586 val 0.4802
+baseline 50% epoch 23/200 loss 1.0203 val 0.4637
+baseline 50% epoch 24/200 loss 1.0035 val 0.4849
+baseline 50% epoch 25/200 loss 0.9621 val 0.4669
+baseline 50% epoch 26/200 loss 0.9372 val 0.4146
+baseline 50% epoch 27/200 loss 0.9090 val 0.4801
+baseline 50% epoch 28/200 loss 0.8820 val 0.4162
+baseline 50% epoch 29/200 loss 0.8665 val 0.4292
+baseline 50% epoch 30/200 loss 0.8229 val 0.4471
+baseline 50% epoch 31/200 loss 0.8122 val 0.4821
+baseline 50% epoch 32/200 loss 0.7959 val 0.4860
+baseline 50% epoch 33/200 loss 0.7626 val 0.4223
+baseline 50% epoch 34/200 loss 0.7523 val 0.4631
+baseline 50% epoch 35/200 loss 0.7286 val 0.4425
+baseline 50% epoch 36/200 loss 0.7222 val 0.4710
+baseline 50% epoch 37/200 loss 0.7272 val 0.4920
+baseline 50% epoch 38/200 loss 0.6936 val 0.4828
+baseline 50% epoch 39/200 loss 0.6750 val 0.4855
+baseline 50% epoch 40/200 loss 0.6645 val 0.5095
+baseline 50% epoch 41/200 loss 0.6613 val 0.4736
+baseline 50% epoch 42/200 loss 0.6483 val 0.4836
+baseline 50% epoch 43/200 loss 0.6185 val 0.4580
+baseline 50% epoch 44/200 loss 0.6070 val 0.4900
+baseline 50% epoch 45/200 loss 0.6073 val 0.4802
+baseline 50% epoch 46/200 loss 0.6071 val 0.5180
+baseline 50% epoch 47/200 loss 0.6444 val 0.5235
+baseline 50% epoch 48/200 loss 0.5695 val 0.4906
+baseline 50% epoch 49/200 loss 0.5467 val 0.4968
+baseline 50% epoch 50/200 loss 0.5630 val 0.5142
+baseline 50% epoch 51/200 loss 0.5003 val 0.5109
+baseline 50% epoch 52/200 loss 0.5430 val 0.4740
+baseline 50% epoch 53/200 loss 0.5497 val 0.4684
+baseline 50% epoch 54/200 loss 0.5330 val 0.4979
+baseline 50% epoch 55/200 loss 0.5344 val 0.5066
+baseline 50% epoch 56/200 loss 0.5111 val 0.4849
+baseline 50% epoch 57/200 loss 0.4731 val 0.5053
+baseline 50% epoch 58/200 loss 0.4928 val 0.4727
+baseline 50% epoch 59/200 loss 0.5084 val 0.4912
+baseline 50% epoch 60/200 loss 0.4654 val 0.5100
+baseline 50% epoch 61/200 loss 0.4915 val 0.4867
+baseline 50% epoch 62/200 loss 0.4765 val 0.5073
+baseline 50% epoch 63/200 loss 0.4594 val 0.5184
+baseline 50% epoch 64/200 loss 0.4259 val 0.5052
+baseline 50% epoch 65/200 loss 0.4516 val 0.5035
+baseline 50% epoch 66/200 loss 0.4447 val 0.5048
+baseline 50% epoch 67/200 loss 0.4433 val 0.4733
+baseline 50% epoch 68/200 loss 0.4234 val 0.4706
+baseline 50% epoch 69/200 loss 0.4172 val 0.5085
+baseline 50% epoch 70/200 loss 0.3961 val 0.4909
+baseline 50% epoch 71/200 loss 0.3952 val 0.5229
+baseline 50% epoch 72/200 loss 0.3893 val 0.5273
+baseline 50% epoch 73/200 loss 0.4014 val 0.5137
+baseline 50% epoch 74/200 loss 0.3588 val 0.5406
+baseline 50% epoch 75/200 loss 0.3709 val 0.5121
+baseline 50% epoch 76/200 loss 0.3713 val 0.5262
+baseline 50% epoch 77/200 loss 0.3872 val 0.4788
+baseline 50% epoch 78/200 loss 0.3436 val 0.5426
+baseline 50% epoch 79/200 loss 0.3230 val 0.4713
+baseline 50% epoch 80/200 loss 0.3554 val 0.5212
+baseline 50% epoch 81/200 loss 0.3347 val 0.5331
+baseline 50% epoch 82/200 loss 0.3337 val 0.5229
+baseline 50% epoch 83/200 loss 0.3041 val 0.5171
+baseline 50% epoch 84/200 loss 0.3390 val 0.5161
+baseline 50% epoch 85/200 loss 0.3336 val 0.5402
+baseline 50% epoch 86/200 loss 0.2838 val 0.5038
+baseline 50% epoch 87/200 loss 0.2698 val 0.5418
+baseline 50% epoch 88/200 loss 0.2703 val 0.5335
+baseline 50% epoch 89/200 loss 0.2588 val 0.5223
+baseline 50% epoch 90/200 loss 0.3089 val 0.5408
+baseline 50% epoch 91/200 loss 0.2668 val 0.5483
+baseline 50% epoch 92/200 loss 0.2491 val 0.5074
+baseline 50% epoch 93/200 loss 0.2496 val 0.5579
+baseline 50% epoch 94/200 loss 0.2679 val 0.5212
+baseline 50% epoch 95/200 loss 0.2315 val 0.5361
+baseline 50% epoch 96/200 loss 0.2408 val 0.5259
+baseline 50% epoch 97/200 loss 0.2183 val 0.5453
+baseline 50% epoch 98/200 loss 0.2116 val 0.5481
+baseline 50% epoch 99/200 loss 0.2314 val 0.5423
+baseline 50% epoch 100/200 loss 0.2073 val 0.5282
+baseline 50% epoch 101/200 loss 0.2062 val 0.5345
+baseline 50% epoch 102/200 loss 0.1918 val 0.5429
+baseline 50% epoch 103/200 loss 0.2119 val 0.5280
+baseline 50% epoch 104/200 loss 0.2172 val 0.5465
+baseline 50% epoch 105/200 loss 0.1972 val 0.5606
+baseline 50% epoch 106/200 loss 0.1522 val 0.5681
+baseline 50% epoch 107/200 loss 0.1545 val 0.5568
+baseline 50% epoch 108/200 loss 0.1264 val 0.5645
+baseline 50% epoch 109/200 loss 0.1199 val 0.5818
+baseline 50% epoch 110/200 loss 0.1320 val 0.5749
+baseline 50% epoch 111/200 loss 0.1198 val 0.5610
+baseline 50% epoch 112/200 loss 0.1398 val 0.5448
+baseline 50% epoch 113/200 loss 0.1358 val 0.5701
+baseline 50% epoch 114/200 loss 0.1244 val 0.5644
+baseline 50% epoch 115/200 loss 0.1535 val 0.5641
+baseline 50% epoch 116/200 loss 0.1561 val 0.5635
+baseline 50% epoch 117/200 loss 0.1634 val 0.5742
+baseline 50% epoch 118/200 loss 0.1170 val 0.5713
+baseline 50% epoch 119/200 loss 0.0966 val 0.5856
+baseline 50% epoch 120/200 loss 0.0871 val 0.5949
+baseline 50% epoch 121/200 loss 0.0684 val 0.5934
+baseline 50% epoch 122/200 loss 0.0485 val 0.6066
+baseline 50% epoch 123/200 loss 0.0469 val 0.6097
+baseline 50% epoch 124/200 loss 0.0406 val 0.6214
+baseline 50% epoch 125/200 loss 0.0353 val 0.6226
+baseline 50% epoch 126/200 loss 0.0261 val 0.6244
+baseline 50% epoch 127/200 loss 0.0286 val 0.6328
+baseline 50% epoch 128/200 loss 0.0269 val 0.6338
+baseline 50% epoch 129/200 loss 0.0259 val 0.6312
+baseline 50% epoch 130/200 loss 0.0234 val 0.6354
+baseline 50% epoch 131/200 loss 0.0213 val 0.6408
+baseline 50% epoch 132/200 loss 0.0192 val 0.6424
+baseline 50% epoch 133/200 loss 0.0197 val 0.6439
+baseline 50% epoch 134/200 loss 0.0167 val 0.6494
+baseline 50% epoch 135/200 loss 0.0220 val 0.6437
+baseline 50% epoch 136/200 loss 0.0197 val 0.6456
+baseline 50% epoch 137/200 loss 0.0230 val 0.6471
+baseline 50% epoch 138/200 loss 0.0178 val 0.6447
+baseline 50% epoch 139/200 loss 0.0166 val 0.6466
+baseline 50% epoch 140/200 loss 0.0208 val 0.6431
+baseline 50% epoch 141/200 loss 0.0163 val 0.6473
+baseline 50% epoch 142/200 loss 0.0175 val 0.6499
+baseline 50% epoch 143/200 loss 0.0157 val 0.6497
+baseline 50% epoch 144/200 loss 0.0144 val 0.6535
+baseline 50% epoch 145/200 loss 0.0143 val 0.6543
+baseline 50% epoch 146/200 loss 0.0144 val 0.6498
+baseline 50% epoch 147/200 loss 0.0160 val 0.6537
+baseline 50% epoch 148/200 loss 0.0141 val 0.6532
+baseline 50% epoch 149/200 loss 0.0146 val 0.6523
+baseline 50% epoch 150/200 loss 0.0142 val 0.6563
+baseline 50% epoch 151/200 loss 0.0137 val 0.6550
+baseline 50% epoch 152/200 loss 0.0139 val 0.6541
+baseline 50% epoch 153/200 loss 0.0138 val 0.6559
+baseline 50% epoch 154/200 loss 0.0133 val 0.6582
+baseline 50% epoch 155/200 loss 0.0138 val 0.6531
+baseline 50% epoch 156/200 loss 0.0136 val 0.6568
+baseline 50% epoch 157/200 loss 0.0129 val 0.6546
+baseline 50% epoch 158/200 loss 0.0144 val 0.6572
+baseline 50% epoch 159/200 loss 0.0131 val 0.6571
+baseline 50% epoch 160/200 loss 0.0125 val 0.6603
+baseline 50% epoch 161/200 loss 0.0124 val 0.6574
+baseline 50% epoch 162/200 loss 0.0126 val 0.6579
+baseline 50% epoch 163/200 loss 0.0122 val 0.6558
+baseline 50% epoch 164/200 loss 0.0121 val 0.6565
+baseline 50% epoch 165/200 loss 0.0120 val 0.6562
+baseline 50% epoch 166/200 loss 0.0124 val 0.6595
+baseline 50% epoch 167/200 loss 0.0122 val 0.6568
+baseline 50% epoch 168/200 loss 0.0125 val 0.6575
+baseline 50% epoch 169/200 loss 0.0120 val 0.6576
+baseline 50% epoch 170/200 loss 0.0120 val 0.6603
+baseline 50% epoch 171/200 loss 0.0115 val 0.6597
+baseline 50% epoch 172/200 loss 0.0115 val 0.6580
+baseline 50% epoch 173/200 loss 0.0117 val 0.6563
+baseline 50% epoch 174/200 loss 0.0115 val 0.6621
+baseline 50% epoch 175/200 loss 0.0114 val 0.6602
+baseline 50% epoch 176/200 loss 0.0112 val 0.6585
+baseline 50% epoch 177/200 loss 0.0114 val 0.6616
+baseline 50% epoch 178/200 loss 0.0116 val 0.6606
+baseline 50% epoch 179/200 loss 0.0111 val 0.6616
+baseline 50% epoch 180/200 loss 0.0114 val 0.6589
+baseline 50% epoch 181/200 loss 0.0111 val 0.6601
+baseline 50% epoch 182/200 loss 0.0114 val 0.6583
+baseline 50% epoch 183/200 loss 0.0109 val 0.6590
+baseline 50% epoch 184/200 loss 0.0112 val 0.6596
+baseline 50% epoch 185/200 loss 0.0110 val 0.6587
+baseline 50% epoch 186/200 loss 0.0111 val 0.6603
+baseline 50% epoch 187/200 loss 0.0110 val 0.6600
+baseline 50% epoch 188/200 loss 0.0111 val 0.6585
+baseline 50% epoch 189/200 loss 0.0109 val 0.6622
+baseline 50% epoch 190/200 loss 0.0107 val 0.6612
+baseline 50% epoch 191/200 loss 0.0107 val 0.6601
+baseline 50% epoch 192/200 loss 0.0108 val 0.6635
+baseline 50% epoch 193/200 loss 0.0107 val 0.6582
+baseline 50% epoch 194/200 loss 0.0109 val 0.6615
+baseline 50% epoch 195/200 loss 0.0106 val 0.6601
+baseline 50% epoch 196/200 loss 0.0108 val 0.6620
+baseline 50% epoch 197/200 loss 0.0106 val 0.6595
+baseline 50% epoch 198/200 loss 0.0107 val 0.6631
+baseline 50% epoch 199/200 loss 0.0108 val 0.6605
+baseline 50% epoch 200/200 loss 0.0109 val 0.6617
+Exercise 0 done in 822 s
+mixmatch_25 epoch 1/100 loss 1.5733 val 0.5070
+mixmatch_25 epoch 2/100 loss 1.4721 val 0.5150
+mixmatch_25 epoch 3/100 loss 1.4577 val 0.5219
+mixmatch_25 epoch 4/100 loss 1.4438 val 0.5163
+mixmatch_25 epoch 5/100 loss 1.4389 val 0.5214
+mixmatch_25 epoch 6/100 loss 1.4292 val 0.5312
+mixmatch_25 epoch 7/100 loss 1.4190 val 0.5290
+mixmatch_25 epoch 8/100 loss 1.4194 val 0.5301
+mixmatch_25 epoch 9/100 loss 1.4155 val 0.5229
+mixmatch_25 epoch 10/100 loss 1.4139 val 0.5290
+mixmatch_25 epoch 11/100 loss 1.4053 val 0.5312
+mixmatch_25 epoch 12/100 loss 1.4042 val 0.5337
+mixmatch_25 epoch 13/100 loss 1.3979 val 0.5288
+mixmatch_25 epoch 14/100 loss 1.4021 val 0.5374
+mixmatch_25 epoch 15/100 loss 1.3944 val 0.5355
+mixmatch_25 epoch 16/100 loss 1.3946 val 0.5362
+mixmatch_25 epoch 17/100 loss 1.3918 val 0.5378
+mixmatch_25 epoch 18/100 loss 1.3882 val 0.5333
+mixmatch_25 epoch 19/100 loss 1.3862 val 0.5352
+mixmatch_25 epoch 20/100 loss 1.3833 val 0.5330
+mixmatch_25 epoch 21/100 loss 1.3842 val 0.5454
+mixmatch_25 epoch 22/100 loss 1.3772 val 0.5399
+mixmatch_25 epoch 23/100 loss 1.3804 val 0.5420
+mixmatch_25 epoch 24/100 loss 1.3802 val 0.5392
+mixmatch_25 epoch 25/100 loss 1.3769 val 0.5372
+mixmatch_25 epoch 26/100 loss 1.3728 val 0.5400
+mixmatch_25 epoch 27/100 loss 1.3695 val 0.5392
+mixmatch_25 epoch 28/100 loss 1.3730 val 0.5344
+mixmatch_25 epoch 29/100 loss 1.3736 val 0.5473
+mixmatch_25 epoch 30/100 loss 1.3680 val 0.5424
+mixmatch_25 epoch 31/100 loss 1.3666 val 0.5403
+mixmatch_25 epoch 32/100 loss 1.3608 val 0.5354
+mixmatch_25 epoch 33/100 loss 1.3623 val 0.5421
+mixmatch_25 epoch 34/100 loss 1.3588 val 0.5393
+mixmatch_25 epoch 35/100 loss 1.3598 val 0.5450
+mixmatch_25 epoch 36/100 loss 1.3546 val 0.5492
+mixmatch_25 epoch 37/100 loss 1.3535 val 0.5440
+mixmatch_25 epoch 38/100 loss 1.3545 val 0.5413
+mixmatch_25 epoch 39/100 loss 1.3535 val 0.5404
+mixmatch_25 epoch 40/100 loss 1.3517 val 0.5458
+mixmatch_25 epoch 41/100 loss 1.3473 val 0.5442
+mixmatch_25 epoch 42/100 loss 1.3503 val 0.5450
+mixmatch_25 epoch 43/100 loss 1.3476 val 0.5464
+mixmatch_25 epoch 44/100 loss 1.3470 val 0.5482
+mixmatch_25 epoch 45/100 loss 1.3449 val 0.5497
+mixmatch_25 epoch 46/100 loss 1.3436 val 0.5535
+mixmatch_25 epoch 47/100 loss 1.3414 val 0.5528
+mixmatch_25 epoch 48/100 loss 1.3360 val 0.5460
+mixmatch_25 epoch 49/100 loss 1.3383 val 0.5557
+mixmatch_25 epoch 50/100 loss 1.3376 val 0.5551
+mixmatch_25 epoch 51/100 loss 1.3373 val 0.5500
+mixmatch_25 epoch 52/100 loss 1.3337 val 0.5527
+mixmatch_25 epoch 53/100 loss 1.3299 val 0.5535
+mixmatch_25 epoch 54/100 loss 1.3280 val 0.5532
+mixmatch_25 epoch 55/100 loss 1.3275 val 0.5487
+mixmatch_25 epoch 56/100 loss 1.3220 val 0.5501
+mixmatch_25 epoch 57/100 loss 1.3278 val 0.5528
+mixmatch_25 epoch 58/100 loss 1.3234 val 0.5527
+mixmatch_25 epoch 59/100 loss 1.3226 val 0.5532
+mixmatch_25 epoch 60/100 loss 1.3244 val 0.5467
+mixmatch_25 epoch 61/100 loss 1.3262 val 0.5529
+mixmatch_25 epoch 62/100 loss 1.3237 val 0.5509
+mixmatch_25 epoch 63/100 loss 1.3266 val 0.5566
+mixmatch_25 epoch 64/100 loss 1.3197 val 0.5585
+mixmatch_25 epoch 65/100 loss 1.3202 val 0.5603
+mixmatch_25 epoch 66/100 loss 1.3181 val 0.5552
+mixmatch_25 epoch 67/100 loss 1.3158 val 0.5558
+mixmatch_25 epoch 68/100 loss 1.3167 val 0.5548
+mixmatch_25 epoch 69/100 loss 1.3170 val 0.5544
+mixmatch_25 epoch 70/100 loss 1.3099 val 0.5589
+mixmatch_25 epoch 71/100 loss 1.3080 val 0.5551
+mixmatch_25 epoch 72/100 loss 1.3097 val 0.5587
+mixmatch_25 epoch 73/100 loss 1.3082 val 0.5557
+mixmatch_25 epoch 74/100 loss 1.3086 val 0.5528
+mixmatch_25 epoch 75/100 loss 1.3060 val 0.5543
+mixmatch_25 epoch 76/100 loss 1.3123 val 0.5543
+mixmatch_25 epoch 77/100 loss 1.3073 val 0.5564
+mixmatch_25 epoch 78/100 loss 1.3055 val 0.5551
+mixmatch_25 epoch 79/100 loss 1.3066 val 0.5531
+mixmatch_25 epoch 80/100 loss 1.3033 val 0.5550
+mixmatch_25 epoch 81/100 loss 1.3009 val 0.5565
+mixmatch_25 epoch 82/100 loss 1.2998 val 0.5584
+mixmatch_25 epoch 83/100 loss 1.3043 val 0.5534
+mixmatch_25 epoch 84/100 loss 1.3011 val 0.5554
+mixmatch_25 epoch 85/100 loss 1.3009 val 0.5566
+mixmatch_25 epoch 86/100 loss 1.3033 val 0.5571
+mixmatch_25 epoch 87/100 loss 1.2979 val 0.5554
+mixmatch_25 epoch 88/100 loss 1.2987 val 0.5550
+mixmatch_25 epoch 89/100 loss 1.2974 val 0.5558
+mixmatch_25 epoch 90/100 loss 1.2973 val 0.5550
+mixmatch_25 epoch 91/100 loss 1.3005 val 0.5551
+mixmatch_25 epoch 92/100 loss 1.2945 val 0.5582
+mixmatch_25 epoch 93/100 loss 1.2964 val 0.5585
+mixmatch_25 epoch 94/100 loss 1.2958 val 0.5555
+mixmatch_25 epoch 95/100 loss 1.2933 val 0.5558
+mixmatch_25 epoch 96/100 loss 1.3013 val 0.5567
+mixmatch_25 epoch 97/100 loss 1.2946 val 0.5558
+mixmatch_25 epoch 98/100 loss 1.2945 val 0.5573
+mixmatch_25 epoch 99/100 loss 1.2952 val 0.5577
+mixmatch_25 epoch 100/100 loss 1.2979 val 0.5559
+mixup_control_25 epoch 1/100 loss 1.5354 val 0.5072
+mixup_control_25 epoch 2/100 loss 1.4547 val 0.5147
+mixup_control_25 epoch 3/100 loss 1.4400 val 0.5102
+mixup_control_25 epoch 4/100 loss 1.4393 val 0.5199
+mixup_control_25 epoch 5/100 loss 1.4270 val 0.5157
+mixup_control_25 epoch 6/100 loss 1.4150 val 0.5190
+mixup_control_25 epoch 7/100 loss 1.4044 val 0.5274
+mixup_control_25 epoch 8/100 loss 1.4076 val 0.5257
+mixup_control_25 epoch 9/100 loss 1.3910 val 0.5217
+mixup_control_25 epoch 10/100 loss 1.4007 val 0.5233
+mixup_control_25 epoch 11/100 loss 1.3974 val 0.5136
+mixup_control_25 epoch 12/100 loss 1.3832 val 0.5250
+mixup_control_25 epoch 13/100 loss 1.3859 val 0.5274
+mixup_control_25 epoch 14/100 loss 1.3820 val 0.5227
+mixup_control_25 epoch 15/100 loss 1.3728 val 0.5190
+mixup_control_25 epoch 16/100 loss 1.3758 val 0.5345
+mixup_control_25 epoch 17/100 loss 1.3767 val 0.5201
+mixup_control_25 epoch 18/100 loss 1.3719 val 0.5285
+mixup_control_25 epoch 19/100 loss 1.3660 val 0.5271
+mixup_control_25 epoch 20/100 loss 1.3629 val 0.5325
+mixup_control_25 epoch 21/100 loss 1.3645 val 0.5367
+mixup_control_25 epoch 22/100 loss 1.3617 val 0.5298
+mixup_control_25 epoch 23/100 loss 1.3618 val 0.5301
+mixup_control_25 epoch 24/100 loss 1.3616 val 0.5354
+mixup_control_25 epoch 25/100 loss 1.3633 val 0.5323
+mixup_control_25 epoch 26/100 loss 1.3542 val 0.5301
+mixup_control_25 epoch 27/100 loss 1.3618 val 0.5321
+mixup_control_25 epoch 28/100 loss 1.3474 val 0.5326
+mixup_control_25 epoch 29/100 loss 1.3511 val 0.5337
+mixup_control_25 epoch 30/100 loss 1.3449 val 0.5230
+mixup_control_25 epoch 31/100 loss 1.3472 val 0.5337
+mixup_control_25 epoch 32/100 loss 1.3459 val 0.5407
+mixup_control_25 epoch 33/100 loss 1.3369 val 0.5327
+mixup_control_25 epoch 34/100 loss 1.3396 val 0.5320
+mixup_control_25 epoch 35/100 loss 1.3340 val 0.5348
+mixup_control_25 epoch 36/100 loss 1.3338 val 0.5408
+mixup_control_25 epoch 37/100 loss 1.3363 val 0.5361
+mixup_control_25 epoch 38/100 loss 1.3360 val 0.5364
+mixup_control_25 epoch 39/100 loss 1.3325 val 0.5410
+mixup_control_25 epoch 40/100 loss 1.3297 val 0.5355
+mixup_control_25 epoch 41/100 loss 1.3289 val 0.5437
+mixup_control_25 epoch 42/100 loss 1.3279 val 0.5415
+mixup_control_25 epoch 43/100 loss 1.3245 val 0.5396
+mixup_control_25 epoch 44/100 loss 1.3235 val 0.5376
+mixup_control_25 epoch 45/100 loss 1.3139 val 0.5444
+mixup_control_25 epoch 46/100 loss 1.3305 val 0.5456
+mixup_control_25 epoch 47/100 loss 1.3220 val 0.5438
+mixup_control_25 epoch 48/100 loss 1.3194 val 0.5457
+mixup_control_25 epoch 49/100 loss 1.3185 val 0.5437
+mixup_control_25 epoch 50/100 loss 1.3151 val 0.5507
+mixup_control_25 epoch 51/100 loss 1.3148 val 0.5405
+mixup_control_25 epoch 52/100 loss 1.3112 val 0.5502
+mixup_control_25 epoch 53/100 loss 1.3069 val 0.5515
+mixup_control_25 epoch 54/100 loss 1.3086 val 0.5494
+mixup_control_25 epoch 55/100 loss 1.3041 val 0.5501
+mixup_control_25 epoch 56/100 loss 1.3001 val 0.5521
+mixup_control_25 epoch 57/100 loss 1.2990 val 0.5491
+mixup_control_25 epoch 58/100 loss 1.3052 val 0.5485
+mixup_control_25 epoch 59/100 loss 1.3016 val 0.5491
+mixup_control_25 epoch 60/100 loss 1.2974 val 0.5485
+mixup_control_25 epoch 61/100 loss 1.2971 val 0.5504
+mixup_control_25 epoch 62/100 loss 1.2922 val 0.5502
+mixup_control_25 epoch 63/100 loss 1.3010 val 0.5553
+mixup_control_25 epoch 64/100 loss 1.2927 val 0.5528
+mixup_control_25 epoch 65/100 loss 1.2964 val 0.5565
+mixup_control_25 epoch 66/100 loss 1.2969 val 0.5581
+mixup_control_25 epoch 67/100 loss 1.2905 val 0.5576
+mixup_control_25 epoch 68/100 loss 1.2917 val 0.5536
+mixup_control_25 epoch 69/100 loss 1.2894 val 0.5579
+mixup_control_25 epoch 70/100 loss 1.2922 val 0.5572
+mixup_control_25 epoch 71/100 loss 1.2870 val 0.5580
+mixup_control_25 epoch 72/100 loss 1.2832 val 0.5617
+mixup_control_25 epoch 73/100 loss 1.2832 val 0.5621
+mixup_control_25 epoch 74/100 loss 1.2894 val 0.5621
+mixup_control_25 epoch 75/100 loss 1.2792 val 0.5607
+mixup_control_25 epoch 76/100 loss 1.2823 val 0.5612
+mixup_control_25 epoch 77/100 loss 1.2843 val 0.5609
+mixup_control_25 epoch 78/100 loss 1.2823 val 0.5629
+mixup_control_25 epoch 79/100 loss 1.2819 val 0.5631
+mixup_control_25 epoch 80/100 loss 1.2813 val 0.5620
+mixup_control_25 epoch 81/100 loss 1.2769 val 0.5632
+mixup_control_25 epoch 82/100 loss 1.2814 val 0.5628
+mixup_control_25 epoch 83/100 loss 1.2771 val 0.5633
+mixup_control_25 epoch 84/100 loss 1.2805 val 0.5629
+mixup_control_25 epoch 85/100 loss 1.2755 val 0.5629
+mixup_control_25 epoch 86/100 loss 1.2729 val 0.5654
+mixup_control_25 epoch 87/100 loss 1.2750 val 0.5632
+mixup_control_25 epoch 88/100 loss 1.2763 val 0.5646
+mixup_control_25 epoch 89/100 loss 1.2827 val 0.5650
+mixup_control_25 epoch 90/100 loss 1.2821 val 0.5640
+mixup_control_25 epoch 91/100 loss 1.2788 val 0.5633
+mixup_control_25 epoch 92/100 loss 1.2726 val 0.5644
+mixup_control_25 epoch 93/100 loss 1.2686 val 0.5643
+mixup_control_25 epoch 94/100 loss 1.2796 val 0.5653
+mixup_control_25 epoch 95/100 loss 1.2769 val 0.5647
+mixup_control_25 epoch 96/100 loss 1.2742 val 0.5653
+mixup_control_25 epoch 97/100 loss 1.2788 val 0.5638
+mixup_control_25 epoch 98/100 loss 1.2714 val 0.5634
+mixup_control_25 epoch 99/100 loss 1.2798 val 0.5644
+mixup_control_25 epoch 100/100 loss 1.2742 val 0.5649
+mixmatch_50 epoch 1/100 loss 1.7206 val 0.5271
+mixmatch_50 epoch 2/100 loss 1.6633 val 0.5592
+mixmatch_50 epoch 3/100 loss 1.6289 val 0.5586
+mixmatch_50 epoch 4/100 loss 1.6107 val 0.5734
+mixmatch_50 epoch 5/100 loss 1.5866 val 0.5838
+mixmatch_50 epoch 6/100 loss 1.5720 val 0.5864
+mixmatch_50 epoch 7/100 loss 1.5690 val 0.5891
+mixmatch_50 epoch 8/100 loss 1.5522 val 0.5899
+mixmatch_50 epoch 9/100 loss 1.5506 val 0.5939
+mixmatch_50 epoch 10/100 loss 1.5317 val 0.5888
+mixmatch_50 epoch 11/100 loss 1.5302 val 0.6013
+mixmatch_50 epoch 12/100 loss 1.5202 val 0.5982
+mixmatch_50 epoch 13/100 loss 1.5054 val 0.6014
+mixmatch_50 epoch 14/100 loss 1.5093 val 0.5988
+mixmatch_50 epoch 15/100 loss 1.5064 val 0.6088
+mixmatch_50 epoch 16/100 loss 1.4990 val 0.6007
+mixmatch_50 epoch 17/100 loss 1.4917 val 0.5950
+mixmatch_50 epoch 18/100 loss 1.4771 val 0.5980
+mixmatch_50 epoch 19/100 loss 1.4874 val 0.5973
+mixmatch_50 epoch 20/100 loss 1.4862 val 0.6048
+mixmatch_50 epoch 21/100 loss 1.4813 val 0.6048
+mixmatch_50 epoch 22/100 loss 1.4771 val 0.6142
+mixmatch_50 epoch 23/100 loss 1.4702 val 0.6155
+mixmatch_50 epoch 24/100 loss 1.4730 val 0.6145
+mixmatch_50 epoch 25/100 loss 1.4672 val 0.6021
+mixmatch_50 epoch 26/100 loss 1.4543 val 0.6068
+mixmatch_50 epoch 27/100 loss 1.4458 val 0.6136
+mixmatch_50 epoch 28/100 loss 1.4488 val 0.6118
+mixmatch_50 epoch 29/100 loss 1.4609 val 0.6092
+mixmatch_50 epoch 30/100 loss 1.4558 val 0.6168
+mixmatch_50 epoch 31/100 loss 1.4477 val 0.6070
+mixmatch_50 epoch 32/100 loss 1.4530 val 0.6163
+mixmatch_50 epoch 33/100 loss 1.4376 val 0.6158
+mixmatch_50 epoch 34/100 loss 1.4453 val 0.6191
+mixmatch_50 epoch 35/100 loss 1.4382 val 0.6196
+mixmatch_50 epoch 36/100 loss 1.4327 val 0.6210
+mixmatch_50 epoch 37/100 loss 1.4323 val 0.6189
+mixmatch_50 epoch 38/100 loss 1.4259 val 0.6193
+mixmatch_50 epoch 39/100 loss 1.4204 val 0.6302
+mixmatch_50 epoch 40/100 loss 1.4146 val 0.6238
+mixmatch_50 epoch 41/100 loss 1.4236 val 0.6248
+mixmatch_50 epoch 42/100 loss 1.4232 val 0.6193
+mixmatch_50 epoch 43/100 loss 1.4127 val 0.6267
+mixmatch_50 epoch 44/100 loss 1.4066 val 0.6273
+mixmatch_50 epoch 45/100 loss 1.4218 val 0.6206
+mixmatch_50 epoch 46/100 loss 1.4136 val 0.6328
+mixmatch_50 epoch 47/100 loss 1.4001 val 0.6282
+mixmatch_50 epoch 48/100 loss 1.4006 val 0.6317
+mixmatch_50 epoch 49/100 loss 1.3954 val 0.6333
+mixmatch_50 epoch 50/100 loss 1.4007 val 0.6286
+mixmatch_50 epoch 51/100 loss 1.3943 val 0.6313
+mixmatch_50 epoch 52/100 loss 1.3922 val 0.6309
+mixmatch_50 epoch 53/100 loss 1.4001 val 0.6395
+mixmatch_50 epoch 54/100 loss 1.3907 val 0.6368
+mixmatch_50 epoch 55/100 loss 1.3837 val 0.6299
+mixmatch_50 epoch 56/100 loss 1.3864 val 0.6314
+mixmatch_50 epoch 57/100 loss 1.3867 val 0.6326
+mixmatch_50 epoch 58/100 loss 1.3808 val 0.6328
+mixmatch_50 epoch 59/100 loss 1.3776 val 0.6331
+mixmatch_50 epoch 60/100 loss 1.3716 val 0.6396
+mixmatch_50 epoch 61/100 loss 1.3774 val 0.6368
+mixmatch_50 epoch 62/100 loss 1.3687 val 0.6404
+mixmatch_50 epoch 63/100 loss 1.3747 val 0.6378
+mixmatch_50 epoch 64/100 loss 1.3735 val 0.6418
+mixmatch_50 epoch 65/100 loss 1.3688 val 0.6351
+mixmatch_50 epoch 66/100 loss 1.3670 val 0.6373
+mixmatch_50 epoch 67/100 loss 1.3661 val 0.6403
+mixmatch_50 epoch 68/100 loss 1.3665 val 0.6412
+mixmatch_50 epoch 69/100 loss 1.3636 val 0.6388
+mixmatch_50 epoch 70/100 loss 1.3564 val 0.6402
+mixmatch_50 epoch 71/100 loss 1.3545 val 0.6403
+mixmatch_50 epoch 72/100 loss 1.3561 val 0.6390
+mixmatch_50 epoch 73/100 loss 1.3552 val 0.6433
+mixmatch_50 epoch 74/100 loss 1.3627 val 0.6452
+mixmatch_50 epoch 75/100 loss 1.3518 val 0.6471
+mixmatch_50 epoch 76/100 loss 1.3527 val 0.6452
+mixmatch_50 epoch 77/100 loss 1.3443 val 0.6449
+mixmatch_50 epoch 78/100 loss 1.3538 val 0.6456
+mixmatch_50 epoch 79/100 loss 1.3485 val 0.6454
+mixmatch_50 epoch 80/100 loss 1.3494 val 0.6432
+mixmatch_50 epoch 81/100 loss 1.3475 val 0.6486
+mixmatch_50 epoch 82/100 loss 1.3461 val 0.6459
+mixmatch_50 epoch 83/100 loss 1.3467 val 0.6481
+mixmatch_50 epoch 84/100 loss 1.3420 val 0.6465
+mixmatch_50 epoch 85/100 loss 1.3461 val 0.6496
+mixmatch_50 epoch 86/100 loss 1.3456 val 0.6473
+mixmatch_50 epoch 87/100 loss 1.3510 val 0.6485
+mixmatch_50 epoch 88/100 loss 1.3506 val 0.6481
+mixmatch_50 epoch 89/100 loss 1.3404 val 0.6454
+mixmatch_50 epoch 90/100 loss 1.3435 val 0.6476
+mixmatch_50 epoch 91/100 loss 1.3433 val 0.6458
+mixmatch_50 epoch 92/100 loss 1.3453 val 0.6453
+mixmatch_50 epoch 93/100 loss 1.3384 val 0.6463
+mixmatch_50 epoch 94/100 loss 1.3466 val 0.6481
+mixmatch_50 epoch 95/100 loss 1.3421 val 0.6466
+mixmatch_50 epoch 96/100 loss 1.3386 val 0.6479
+mixmatch_50 epoch 97/100 loss 1.3383 val 0.6465
+mixmatch_50 epoch 98/100 loss 1.3454 val 0.6469
+mixmatch_50 epoch 99/100 loss 1.3450 val 0.6480
+mixmatch_50 epoch 100/100 loss 1.3428 val 0.6474
+mixup_control_50 epoch 1/100 loss 1.7303 val 0.5004
+mixup_control_50 epoch 2/100 loss 1.6711 val 0.5533
+mixup_control_50 epoch 3/100 loss 1.6317 val 0.5595
+mixup_control_50 epoch 4/100 loss 1.6069 val 0.5677
+mixup_control_50 epoch 5/100 loss 1.5946 val 0.5734
+mixup_control_50 epoch 6/100 loss 1.5686 val 0.5890
+mixup_control_50 epoch 7/100 loss 1.5662 val 0.5863
+mixup_control_50 epoch 8/100 loss 1.5645 val 0.5887
+mixup_control_50 epoch 9/100 loss 1.5462 val 0.5976
+mixup_control_50 epoch 10/100 loss 1.5341 val 0.5891
+mixup_control_50 epoch 11/100 loss 1.5252 val 0.5965
+mixup_control_50 epoch 12/100 loss 1.5247 val 0.5959
+mixup_control_50 epoch 13/100 loss 1.5197 val 0.5906
+mixup_control_50 epoch 14/100 loss 1.5089 val 0.6004
+mixup_control_50 epoch 15/100 loss 1.5016 val 0.6048
+mixup_control_50 epoch 16/100 loss 1.4945 val 0.6072
+mixup_control_50 epoch 17/100 loss 1.4949 val 0.6001
+mixup_control_50 epoch 18/100 loss 1.4928 val 0.5951
+mixup_control_50 epoch 19/100 loss 1.4805 val 0.6064
+mixup_control_50 epoch 20/100 loss 1.4756 val 0.6119
+mixup_control_50 epoch 21/100 loss 1.4806 val 0.6047
+mixup_control_50 epoch 22/100 loss 1.4691 val 0.6096
+mixup_control_50 epoch 23/100 loss 1.4797 val 0.6031
+mixup_control_50 epoch 24/100 loss 1.4687 val 0.6124
+mixup_control_50 epoch 25/100 loss 1.4653 val 0.6183
+mixup_control_50 epoch 26/100 loss 1.4709 val 0.6121
+mixup_control_50 epoch 27/100 loss 1.4551 val 0.6103
+mixup_control_50 epoch 28/100 loss 1.4595 val 0.6110
+mixup_control_50 epoch 29/100 loss 1.4556 val 0.6112
+mixup_control_50 epoch 30/100 loss 1.4577 val 0.6121
+mixup_control_50 epoch 31/100 loss 1.4532 val 0.6219
+mixup_control_50 epoch 32/100 loss 1.4368 val 0.6150
+mixup_control_50 epoch 33/100 loss 1.4318 val 0.6195
+mixup_control_50 epoch 34/100 loss 1.4306 val 0.6204
+mixup_control_50 epoch 35/100 loss 1.4357 val 0.6165
+mixup_control_50 epoch 36/100 loss 1.4292 val 0.6235
+mixup_control_50 epoch 37/100 loss 1.4181 val 0.6221
+mixup_control_50 epoch 38/100 loss 1.4269 val 0.6214
+mixup_control_50 epoch 39/100 loss 1.4246 val 0.6175
+mixup_control_50 epoch 40/100 loss 1.4207 val 0.6299
+mixup_control_50 epoch 41/100 loss 1.4117 val 0.6159
+mixup_control_50 epoch 42/100 loss 1.4162 val 0.6265
+mixup_control_50 epoch 43/100 loss 1.4085 val 0.6263
+mixup_control_50 epoch 44/100 loss 1.4120 val 0.6254
+mixup_control_50 epoch 45/100 loss 1.4032 val 0.6232
+mixup_control_50 epoch 46/100 loss 1.4005 val 0.6276
+mixup_control_50 epoch 47/100 loss 1.3919 val 0.6246
+mixup_control_50 epoch 48/100 loss 1.3954 val 0.6261
+mixup_control_50 epoch 49/100 loss 1.4042 val 0.6261
+mixup_control_50 epoch 50/100 loss 1.3963 val 0.6230
+mixup_control_50 epoch 51/100 loss 1.3915 val 0.6261
+mixup_control_50 epoch 52/100 loss 1.3881 val 0.6368
+mixup_control_50 epoch 53/100 loss 1.3890 val 0.6359
+mixup_control_50 epoch 54/100 loss 1.3806 val 0.6343
+mixup_control_50 epoch 55/100 loss 1.3754 val 0.6361
+mixup_control_50 epoch 56/100 loss 1.3727 val 0.6339
+mixup_control_50 epoch 57/100 loss 1.3815 val 0.6367
+mixup_control_50 epoch 58/100 loss 1.3745 val 0.6351
+mixup_control_50 epoch 59/100 loss 1.3767 val 0.6318
+mixup_control_50 epoch 60/100 loss 1.3689 val 0.6336
+mixup_control_50 epoch 61/100 loss 1.3692 val 0.6338
+mixup_control_50 epoch 62/100 loss 1.3667 val 0.6377
+mixup_control_50 epoch 63/100 loss 1.3551 val 0.6393
+mixup_control_50 epoch 64/100 loss 1.3724 val 0.6381
+mixup_control_50 epoch 65/100 loss 1.3537 val 0.6457
+mixup_control_50 epoch 66/100 loss 1.3622 val 0.6393
+mixup_control_50 epoch 67/100 loss 1.3577 val 0.6376
+mixup_control_50 epoch 68/100 loss 1.3492 val 0.6382
+mixup_control_50 epoch 69/100 loss 1.3491 val 0.6422
+mixup_control_50 epoch 70/100 loss 1.3526 val 0.6421
+mixup_control_50 epoch 71/100 loss 1.3452 val 0.6387
+mixup_control_50 epoch 72/100 loss 1.3450 val 0.6415
+mixup_control_50 epoch 73/100 loss 1.3392 val 0.6406
+mixup_control_50 epoch 74/100 loss 1.3443 val 0.6435
+mixup_control_50 epoch 75/100 loss 1.3419 val 0.6439
+mixup_control_50 epoch 76/100 loss 1.3431 val 0.6458
+mixup_control_50 epoch 77/100 loss 1.3363 val 0.6416
+mixup_control_50 epoch 78/100 loss 1.3438 val 0.6449
+mixup_control_50 epoch 79/100 loss 1.3356 val 0.6453
+mixup_control_50 epoch 80/100 loss 1.3343 val 0.6444
+mixup_control_50 epoch 81/100 loss 1.3327 val 0.6457
+mixup_control_50 epoch 82/100 loss 1.3388 val 0.6472
+mixup_control_50 epoch 83/100 loss 1.3370 val 0.6458
+mixup_control_50 epoch 84/100 loss 1.3357 val 0.6446
+mixup_control_50 epoch 85/100 loss 1.3331 val 0.6490
+mixup_control_50 epoch 86/100 loss 1.3380 val 0.6469
+mixup_control_50 epoch 87/100 loss 1.3306 val 0.6456
+mixup_control_50 epoch 88/100 loss 1.3369 val 0.6473
+mixup_control_50 epoch 89/100 loss 1.3347 val 0.6475
+mixup_control_50 epoch 90/100 loss 1.3363 val 0.6484
+mixup_control_50 epoch 91/100 loss 1.3370 val 0.6489
+mixup_control_50 epoch 92/100 loss 1.3256 val 0.6475
+mixup_control_50 epoch 93/100 loss 1.3335 val 0.6479
+mixup_control_50 epoch 94/100 loss 1.3319 val 0.6486
+mixup_control_50 epoch 95/100 loss 1.3290 val 0.6486
+mixup_control_50 epoch 96/100 loss 1.3305 val 0.6470
+mixup_control_50 epoch 97/100 loss 1.3317 val 0.6486
+mixup_control_50 epoch 98/100 loss 1.3299 val 0.6484
+mixup_control_50 epoch 99/100 loss 1.3282 val 0.6480
+mixup_control_50 epoch 100/100 loss 1.3278 val 0.6490
+Exercise 1 done in 3122 s
+embedding 25% epoch 1/100 loss 0.0347 R@1 0.4775
+embedding 25% epoch 2/100 loss 0.0277 R@1 0.4807
+embedding 25% epoch 3/100 loss 0.0256 R@1 0.4821
+embedding 25% epoch 4/100 loss 0.0235 R@1 0.4780
+embedding 25% epoch 5/100 loss 0.0208 R@1 0.4816
+embedding 25% epoch 6/100 loss 0.0207 R@1 0.4783
+embedding 25% epoch 7/100 loss 0.0185 R@1 0.4777
+embedding 25% epoch 8/100 loss 0.0182 R@1 0.4782
+embedding 25% epoch 9/100 loss 0.0172 R@1 0.4796
+embedding 25% epoch 10/100 loss 0.0164 R@1 0.4782
+embedding 25% epoch 11/100 loss 0.0158 R@1 0.4767
+embedding 25% epoch 12/100 loss 0.0153 R@1 0.4787
+embedding 25% epoch 13/100 loss 0.0149 R@1 0.4751
+embedding 25% epoch 14/100 loss 0.0138 R@1 0.4770
+embedding 25% epoch 15/100 loss 0.0142 R@1 0.4788
+embedding 25% epoch 16/100 loss 0.0129 R@1 0.4762
+embedding 25% epoch 17/100 loss 0.0130 R@1 0.4773
+embedding 25% epoch 18/100 loss 0.0118 R@1 0.4766
+embedding 25% epoch 19/100 loss 0.0116 R@1 0.4793
+embedding 25% epoch 20/100 loss 0.0115 R@1 0.4786
+embedding 25% epoch 21/100 loss 0.0115 R@1 0.4769
+embedding 25% epoch 22/100 loss 0.0112 R@1 0.4783
+embedding 25% epoch 23/100 loss 0.0105 R@1 0.4784
+embedding 25% epoch 24/100 loss 0.0107 R@1 0.4785
+embedding 25% epoch 25/100 loss 0.0103 R@1 0.4786
+embedding 25% epoch 26/100 loss 0.0099 R@1 0.4800
+embedding 25% epoch 27/100 loss 0.0098 R@1 0.4806
+embedding 25% epoch 28/100 loss 0.0093 R@1 0.4792
+embedding 25% epoch 29/100 loss 0.0097 R@1 0.4786
+embedding 25% epoch 30/100 loss 0.0092 R@1 0.4772
+embedding 25% epoch 31/100 loss 0.0089 R@1 0.4799
+embedding 25% epoch 32/100 loss 0.0083 R@1 0.4810
+embedding 25% epoch 33/100 loss 0.0084 R@1 0.4808
+embedding 25% epoch 34/100 loss 0.0080 R@1 0.4815
+embedding 25% epoch 35/100 loss 0.0082 R@1 0.4815
+embedding 25% epoch 36/100 loss 0.0082 R@1 0.4816
+embedding 25% epoch 37/100 loss 0.0081 R@1 0.4823
+embedding 25% epoch 38/100 loss 0.0079 R@1 0.4839
+embedding 25% epoch 39/100 loss 0.0074 R@1 0.4822
+embedding 25% epoch 40/100 loss 0.0074 R@1 0.4830
+embedding 25% epoch 41/100 loss 0.0075 R@1 0.4835
+embedding 25% epoch 42/100 loss 0.0073 R@1 0.4828
+embedding 25% epoch 43/100 loss 0.0070 R@1 0.4831
+embedding 25% epoch 44/100 loss 0.0070 R@1 0.4824
+embedding 25% epoch 45/100 loss 0.0067 R@1 0.4834
+embedding 25% epoch 46/100 loss 0.0069 R@1 0.4823
+embedding 25% epoch 47/100 loss 0.0067 R@1 0.4848
+embedding 25% epoch 48/100 loss 0.0068 R@1 0.4851
+embedding 25% epoch 49/100 loss 0.0067 R@1 0.4843
+embedding 25% epoch 50/100 loss 0.0066 R@1 0.4837
+embedding 25% epoch 51/100 loss 0.0065 R@1 0.4835
+embedding 25% epoch 52/100 loss 0.0065 R@1 0.4833
+embedding 25% epoch 53/100 loss 0.0064 R@1 0.4827
+embedding 25% epoch 54/100 loss 0.0062 R@1 0.4848
+embedding 25% epoch 55/100 loss 0.0061 R@1 0.4836
+embedding 25% epoch 56/100 loss 0.0062 R@1 0.4841
+embedding 25% epoch 57/100 loss 0.0056 R@1 0.4824
+embedding 25% epoch 58/100 loss 0.0061 R@1 0.4832
+embedding 25% epoch 59/100 loss 0.0059 R@1 0.4844
+embedding 25% epoch 60/100 loss 0.0060 R@1 0.4810
+embedding 25% epoch 61/100 loss 0.0060 R@1 0.4849
+embedding 25% epoch 62/100 loss 0.0059 R@1 0.4832
+embedding 25% epoch 63/100 loss 0.0059 R@1 0.4839
+embedding 25% epoch 64/100 loss 0.0058 R@1 0.4834
+embedding 25% epoch 65/100 loss 0.0059 R@1 0.4837
+embedding 25% epoch 66/100 loss 0.0059 R@1 0.4849
+embedding 25% epoch 67/100 loss 0.0057 R@1 0.4857
+embedding 25% epoch 68/100 loss 0.0060 R@1 0.4833
+embedding 25% epoch 69/100 loss 0.0055 R@1 0.4856
+embedding 25% epoch 70/100 loss 0.0057 R@1 0.4844
+embedding 25% epoch 71/100 loss 0.0053 R@1 0.4853
+embedding 25% epoch 72/100 loss 0.0057 R@1 0.4840
+embedding 25% epoch 73/100 loss 0.0055 R@1 0.4817
+embedding 25% epoch 74/100 loss 0.0054 R@1 0.4855
+embedding 25% epoch 75/100 loss 0.0054 R@1 0.4850
+embedding 25% epoch 76/100 loss 0.0054 R@1 0.4827
+embedding 25% epoch 77/100 loss 0.0053 R@1 0.4839
+embedding 25% epoch 78/100 loss 0.0055 R@1 0.4844
+embedding 25% epoch 79/100 loss 0.0055 R@1 0.4857
+embedding 25% epoch 80/100 loss 0.0056 R@1 0.4845
+embedding 25% epoch 81/100 loss 0.0056 R@1 0.4858
+embedding 25% epoch 82/100 loss 0.0053 R@1 0.4850
+embedding 25% epoch 83/100 loss 0.0050 R@1 0.4838
+embedding 25% epoch 84/100 loss 0.0053 R@1 0.4835
+embedding 25% epoch 85/100 loss 0.0055 R@1 0.4852
+embedding 25% epoch 86/100 loss 0.0054 R@1 0.4840
+embedding 25% epoch 87/100 loss 0.0056 R@1 0.4842
+embedding 25% epoch 88/100 loss 0.0053 R@1 0.4840
+embedding 25% epoch 89/100 loss 0.0054 R@1 0.4849
+embedding 25% epoch 90/100 loss 0.0054 R@1 0.4831
+embedding 25% epoch 91/100 loss 0.0055 R@1 0.4832
+embedding 25% epoch 92/100 loss 0.0053 R@1 0.4861
+embedding 25% epoch 93/100 loss 0.0053 R@1 0.4843
+embedding 25% epoch 94/100 loss 0.0056 R@1 0.4848
+embedding 25% epoch 95/100 loss 0.0056 R@1 0.4825
+embedding 25% epoch 96/100 loss 0.0053 R@1 0.4830
+embedding 25% epoch 97/100 loss 0.0052 R@1 0.4834
+embedding 25% epoch 98/100 loss 0.0055 R@1 0.4841
+embedding 25% epoch 99/100 loss 0.0049 R@1 0.4851
+embedding 25% epoch 100/100 loss 0.0053 R@1 0.4846
+embedding 50% epoch 1/100 loss 0.0213 R@1 0.5745
+embedding 50% epoch 2/100 loss 0.0162 R@1 0.5752
+embedding 50% epoch 3/100 loss 0.0140 R@1 0.5816
+embedding 50% epoch 4/100 loss 0.0121 R@1 0.5759
+embedding 50% epoch 5/100 loss 0.0108 R@1 0.5778
+embedding 50% epoch 6/100 loss 0.0102 R@1 0.5779
+embedding 50% epoch 7/100 loss 0.0096 R@1 0.5769
+embedding 50% epoch 8/100 loss 0.0088 R@1 0.5759
+embedding 50% epoch 9/100 loss 0.0085 R@1 0.5812
+embedding 50% epoch 10/100 loss 0.0079 R@1 0.5774
+embedding 50% epoch 11/100 loss 0.0075 R@1 0.5786
+embedding 50% epoch 12/100 loss 0.0072 R@1 0.5778
+embedding 50% epoch 13/100 loss 0.0067 R@1 0.5789
+embedding 50% epoch 14/100 loss 0.0064 R@1 0.5822
+embedding 50% epoch 15/100 loss 0.0059 R@1 0.5791
+embedding 50% epoch 16/100 loss 0.0057 R@1 0.5796
+embedding 50% epoch 17/100 loss 0.0056 R@1 0.5815
+embedding 50% epoch 18/100 loss 0.0051 R@1 0.5836
+embedding 50% epoch 19/100 loss 0.0050 R@1 0.5845
+embedding 50% epoch 20/100 loss 0.0049 R@1 0.5803
+embedding 50% epoch 21/100 loss 0.0047 R@1 0.5821
+embedding 50% epoch 22/100 loss 0.0044 R@1 0.5814
+embedding 50% epoch 23/100 loss 0.0045 R@1 0.5830
+embedding 50% epoch 24/100 loss 0.0042 R@1 0.5827
+embedding 50% epoch 25/100 loss 0.0040 R@1 0.5802
+embedding 50% epoch 26/100 loss 0.0041 R@1 0.5837
+embedding 50% epoch 27/100 loss 0.0038 R@1 0.5830
+embedding 50% epoch 28/100 loss 0.0038 R@1 0.5828
+embedding 50% epoch 29/100 loss 0.0034 R@1 0.5812
+embedding 50% epoch 30/100 loss 0.0036 R@1 0.5834
+embedding 50% epoch 31/100 loss 0.0034 R@1 0.5860
+embedding 50% epoch 32/100 loss 0.0033 R@1 0.5813
+embedding 50% epoch 33/100 loss 0.0033 R@1 0.5825
+embedding 50% epoch 34/100 loss 0.0031 R@1 0.5824
+embedding 50% epoch 35/100 loss 0.0031 R@1 0.5831
+embedding 50% epoch 36/100 loss 0.0029 R@1 0.5827
+embedding 50% epoch 37/100 loss 0.0030 R@1 0.5815
+embedding 50% epoch 38/100 loss 0.0028 R@1 0.5819
+embedding 50% epoch 39/100 loss 0.0029 R@1 0.5849
+embedding 50% epoch 40/100 loss 0.0026 R@1 0.5830
+embedding 50% epoch 41/100 loss 0.0026 R@1 0.5822
+embedding 50% epoch 42/100 loss 0.0027 R@1 0.5872
+embedding 50% epoch 43/100 loss 0.0026 R@1 0.5835
+embedding 50% epoch 44/100 loss 0.0026 R@1 0.5824
+embedding 50% epoch 45/100 loss 0.0024 R@1 0.5851
+embedding 50% epoch 46/100 loss 0.0023 R@1 0.5862
+embedding 50% epoch 47/100 loss 0.0024 R@1 0.5881
+embedding 50% epoch 48/100 loss 0.0024 R@1 0.5828
+embedding 50% epoch 49/100 loss 0.0022 R@1 0.5853
+embedding 50% epoch 50/100 loss 0.0022 R@1 0.5852
+embedding 50% epoch 51/100 loss 0.0022 R@1 0.5828
+embedding 50% epoch 52/100 loss 0.0021 R@1 0.5848
+embedding 50% epoch 53/100 loss 0.0022 R@1 0.5823
+embedding 50% epoch 54/100 loss 0.0021 R@1 0.5823
+embedding 50% epoch 55/100 loss 0.0021 R@1 0.5851
+embedding 50% epoch 56/100 loss 0.0021 R@1 0.5849
+embedding 50% epoch 57/100 loss 0.0020 R@1 0.5853
+embedding 50% epoch 58/100 loss 0.0021 R@1 0.5852
+embedding 50% epoch 59/100 loss 0.0020 R@1 0.5836
+embedding 50% epoch 60/100 loss 0.0019 R@1 0.5846
+embedding 50% epoch 61/100 loss 0.0019 R@1 0.5847
+embedding 50% epoch 62/100 loss 0.0018 R@1 0.5826
+embedding 50% epoch 63/100 loss 0.0019 R@1 0.5860
+embedding 50% epoch 64/100 loss 0.0019 R@1 0.5852
+embedding 50% epoch 65/100 loss 0.0018 R@1 0.5868
+embedding 50% epoch 66/100 loss 0.0018 R@1 0.5838
+embedding 50% epoch 67/100 loss 0.0017 R@1 0.5829
+embedding 50% epoch 68/100 loss 0.0018 R@1 0.5816
+embedding 50% epoch 69/100 loss 0.0018 R@1 0.5837
+embedding 50% epoch 70/100 loss 0.0018 R@1 0.5838
+embedding 50% epoch 71/100 loss 0.0018 R@1 0.5850
+embedding 50% epoch 72/100 loss 0.0018 R@1 0.5868
+embedding 50% epoch 73/100 loss 0.0016 R@1 0.5842
+embedding 50% epoch 74/100 loss 0.0017 R@1 0.5839
+embedding 50% epoch 75/100 loss 0.0017 R@1 0.5838
+embedding 50% epoch 76/100 loss 0.0017 R@1 0.5851
+embedding 50% epoch 77/100 loss 0.0016 R@1 0.5847
+embedding 50% epoch 78/100 loss 0.0017 R@1 0.5843
+embedding 50% epoch 79/100 loss 0.0017 R@1 0.5861
+embedding 50% epoch 80/100 loss 0.0016 R@1 0.5863
+embedding 50% epoch 81/100 loss 0.0016 R@1 0.5829
+embedding 50% epoch 82/100 loss 0.0017 R@1 0.5847
+embedding 50% epoch 83/100 loss 0.0016 R@1 0.5843
+embedding 50% epoch 84/100 loss 0.0017 R@1 0.5849
+embedding 50% epoch 85/100 loss 0.0017 R@1 0.5861
+embedding 50% epoch 86/100 loss 0.0017 R@1 0.5827
+embedding 50% epoch 87/100 loss 0.0017 R@1 0.5855
+embedding 50% epoch 88/100 loss 0.0016 R@1 0.5862
+embedding 50% epoch 89/100 loss 0.0016 R@1 0.5853
+embedding 50% epoch 90/100 loss 0.0017 R@1 0.5847
+embedding 50% epoch 91/100 loss 0.0017 R@1 0.5837
+embedding 50% epoch 92/100 loss 0.0017 R@1 0.5822
+embedding 50% epoch 93/100 loss 0.0017 R@1 0.5836
+embedding 50% epoch 94/100 loss 0.0017 R@1 0.5843
+embedding 50% epoch 95/100 loss 0.0016 R@1 0.5843
+embedding 50% epoch 96/100 loss 0.0017 R@1 0.5862
+embedding 50% epoch 97/100 loss 0.0016 R@1 0.5845
+embedding 50% epoch 98/100 loss 0.0016 R@1 0.5851
+embedding 50% epoch 99/100 loss 0.0017 R@1 0.5853
+embedding 50% epoch 100/100 loss 0.0017 R@1 0.5835
+embedding 100% epoch 1/100 loss 0.0336 R@1 0.6562
+embedding 100% epoch 2/100 loss 0.0244 R@1 0.6538
+embedding 100% epoch 3/100 loss 0.0204 R@1 0.6553
+embedding 100% epoch 4/100 loss 0.0180 R@1 0.6570
+embedding 100% epoch 5/100 loss 0.0157 R@1 0.6592
+embedding 100% epoch 6/100 loss 0.0137 R@1 0.6608
+embedding 100% epoch 7/100 loss 0.0130 R@1 0.6628
+embedding 100% epoch 8/100 loss 0.0114 R@1 0.6615
+embedding 100% epoch 9/100 loss 0.0108 R@1 0.6646
+embedding 100% epoch 10/100 loss 0.0098 R@1 0.6641
+embedding 100% epoch 11/100 loss 0.0094 R@1 0.6665
+embedding 100% epoch 12/100 loss 0.0083 R@1 0.6663
+embedding 100% epoch 13/100 loss 0.0081 R@1 0.6638
+embedding 100% epoch 14/100 loss 0.0074 R@1 0.6659
+embedding 100% epoch 15/100 loss 0.0071 R@1 0.6666
+embedding 100% epoch 16/100 loss 0.0065 R@1 0.6651
+embedding 100% epoch 17/100 loss 0.0063 R@1 0.6642
+embedding 100% epoch 18/100 loss 0.0059 R@1 0.6656
+embedding 100% epoch 19/100 loss 0.0057 R@1 0.6662
+embedding 100% epoch 20/100 loss 0.0054 R@1 0.6677
+embedding 100% epoch 21/100 loss 0.0051 R@1 0.6667
+embedding 100% epoch 22/100 loss 0.0050 R@1 0.6640
+embedding 100% epoch 23/100 loss 0.0047 R@1 0.6627
+embedding 100% epoch 24/100 loss 0.0044 R@1 0.6617
+embedding 100% epoch 25/100 loss 0.0041 R@1 0.6625
+embedding 100% epoch 26/100 loss 0.0040 R@1 0.6639
+embedding 100% epoch 27/100 loss 0.0037 R@1 0.6606
+embedding 100% epoch 28/100 loss 0.0036 R@1 0.6624
+embedding 100% epoch 29/100 loss 0.0034 R@1 0.6599
+embedding 100% epoch 30/100 loss 0.0033 R@1 0.6613
+embedding 100% epoch 31/100 loss 0.0032 R@1 0.6566
+embedding 100% epoch 32/100 loss 0.0030 R@1 0.6576
+embedding 100% epoch 33/100 loss 0.0029 R@1 0.6583
+embedding 100% epoch 34/100 loss 0.0028 R@1 0.6595
+embedding 100% epoch 35/100 loss 0.0028 R@1 0.6536
+embedding 100% epoch 36/100 loss 0.0026 R@1 0.6558
+embedding 100% epoch 37/100 loss 0.0025 R@1 0.6557
+embedding 100% epoch 38/100 loss 0.0026 R@1 0.6538
+embedding 100% epoch 39/100 loss 0.0024 R@1 0.6562
+embedding 100% epoch 40/100 loss 0.0023 R@1 0.6577
+embedding 100% epoch 41/100 loss 0.0022 R@1 0.6550
+embedding 100% epoch 42/100 loss 0.0021 R@1 0.6557
+embedding 100% epoch 43/100 loss 0.0021 R@1 0.6529
+embedding 100% epoch 44/100 loss 0.0020 R@1 0.6566
+embedding 100% epoch 45/100 loss 0.0019 R@1 0.6552
+embedding 100% epoch 46/100 loss 0.0020 R@1 0.6538
+embedding 100% epoch 47/100 loss 0.0018 R@1 0.6566
+embedding 100% epoch 48/100 loss 0.0018 R@1 0.6537
+embedding 100% epoch 49/100 loss 0.0017 R@1 0.6562
+embedding 100% epoch 50/100 loss 0.0017 R@1 0.6527
+embedding 100% epoch 51/100 loss 0.0015 R@1 0.6551
+embedding 100% epoch 52/100 loss 0.0016 R@1 0.6554
+embedding 100% epoch 53/100 loss 0.0014 R@1 0.6558
+embedding 100% epoch 54/100 loss 0.0015 R@1 0.6550
+embedding 100% epoch 55/100 loss 0.0015 R@1 0.6556
+embedding 100% epoch 56/100 loss 0.0014 R@1 0.6539
+embedding 100% epoch 57/100 loss 0.0014 R@1 0.6576
+embedding 100% epoch 58/100 loss 0.0013 R@1 0.6570
+embedding 100% epoch 59/100 loss 0.0013 R@1 0.6566
+embedding 100% epoch 60/100 loss 0.0014 R@1 0.6563
+embedding 100% epoch 61/100 loss 0.0013 R@1 0.6581
+embedding 100% epoch 62/100 loss 0.0012 R@1 0.6541
+embedding 100% epoch 63/100 loss 0.0013 R@1 0.6565
+embedding 100% epoch 64/100 loss 0.0012 R@1 0.6583
+embedding 100% epoch 65/100 loss 0.0012 R@1 0.6576
+embedding 100% epoch 66/100 loss 0.0012 R@1 0.6555
+embedding 100% epoch 67/100 loss 0.0012 R@1 0.6576
+embedding 100% epoch 68/100 loss 0.0011 R@1 0.6574
+embedding 100% epoch 69/100 loss 0.0012 R@1 0.6554
+embedding 100% epoch 70/100 loss 0.0011 R@1 0.6556
+embedding 100% epoch 71/100 loss 0.0010 R@1 0.6557
+embedding 100% epoch 72/100 loss 0.0011 R@1 0.6555
+embedding 100% epoch 73/100 loss 0.0011 R@1 0.6548
+embedding 100% epoch 74/100 loss 0.0010 R@1 0.6552
+embedding 100% epoch 75/100 loss 0.0010 R@1 0.6573
+embedding 100% epoch 76/100 loss 0.0010 R@1 0.6554
+embedding 100% epoch 77/100 loss 0.0010 R@1 0.6560
+embedding 100% epoch 78/100 loss 0.0010 R@1 0.6576
+embedding 100% epoch 79/100 loss 0.0009 R@1 0.6572
+embedding 100% epoch 80/100 loss 0.0009 R@1 0.6594
+embedding 100% epoch 81/100 loss 0.0010 R@1 0.6564
+embedding 100% epoch 82/100 loss 0.0009 R@1 0.6604
+embedding 100% epoch 83/100 loss 0.0010 R@1 0.6587
+embedding 100% epoch 84/100 loss 0.0010 R@1 0.6552
+embedding 100% epoch 85/100 loss 0.0010 R@1 0.6586
+embedding 100% epoch 86/100 loss 0.0009 R@1 0.6554
+embedding 100% epoch 87/100 loss 0.0010 R@1 0.6568
+embedding 100% epoch 88/100 loss 0.0009 R@1 0.6578
+embedding 100% epoch 89/100 loss 0.0009 R@1 0.6565
+embedding 100% epoch 90/100 loss 0.0009 R@1 0.6573
+embedding 100% epoch 91/100 loss 0.0009 R@1 0.6604
+embedding 100% epoch 92/100 loss 0.0010 R@1 0.6596
+embedding 100% epoch 93/100 loss 0.0010 R@1 0.6554
+embedding 100% epoch 94/100 loss 0.0009 R@1 0.6585
+embedding 100% epoch 95/100 loss 0.0009 R@1 0.6576
+embedding 100% epoch 96/100 loss 0.0010 R@1 0.6560
+embedding 100% epoch 97/100 loss 0.0009 R@1 0.6575
+embedding 100% epoch 98/100 loss 0.0010 R@1 0.6589
+embedding 100% epoch 99/100 loss 0.0009 R@1 0.6566
+embedding 100% epoch 100/100 loss 0.0010 R@1 0.6557
+Exercise 2 done in 2157 s
+nearest_pseudo_25 epoch 1/30 loss 0.0483 R@1 0.4886 kept 21404 acc 0.693
+nearest_pseudo_25 epoch 2/30 loss 0.0560 R@1 0.4881 kept 27565 acc 0.604
+nearest_pseudo_25 epoch 3/30 loss 0.0561 R@1 0.4904 kept 28748 acc 0.588
+nearest_pseudo_25 epoch 4/30 loss 0.0563 R@1 0.4878 kept 29104 acc 0.581
+nearest_pseudo_25 epoch 5/30 loss 0.0552 R@1 0.4878 kept 29357 acc 0.577
+nearest_pseudo_25 epoch 6/30 loss 0.0543 R@1 0.4879 kept 29422 acc 0.576
+nearest_pseudo_25 epoch 7/30 loss 0.0526 R@1 0.4864 kept 29488 acc 0.576
+nearest_pseudo_25 epoch 8/30 loss 0.0506 R@1 0.4872 kept 29526 acc 0.575
+nearest_pseudo_25 epoch 9/30 loss 0.0522 R@1 0.4867 kept 29594 acc 0.574
+nearest_pseudo_25 epoch 10/30 loss 0.0506 R@1 0.4890 kept 29634 acc 0.574
+nearest_pseudo_25 epoch 11/30 loss 0.0496 R@1 0.4874 kept 29630 acc 0.572
+nearest_pseudo_25 epoch 12/30 loss 0.0502 R@1 0.4875 kept 29692 acc 0.572
+nearest_pseudo_25 epoch 13/30 loss 0.0491 R@1 0.4854 kept 29685 acc 0.571
+nearest_pseudo_25 epoch 14/30 loss 0.0489 R@1 0.4866 kept 29699 acc 0.571
+nearest_pseudo_25 epoch 15/30 loss 0.0482 R@1 0.4877 kept 29733 acc 0.569
+nearest_pseudo_25 epoch 16/30 loss 0.0479 R@1 0.4854 kept 29721 acc 0.569
+nearest_pseudo_25 epoch 17/30 loss 0.0470 R@1 0.4864 kept 29750 acc 0.568
+nearest_pseudo_25 epoch 18/30 loss 0.0475 R@1 0.4865 kept 29775 acc 0.567
+nearest_pseudo_25 epoch 19/30 loss 0.0469 R@1 0.4893 kept 29746 acc 0.569
+nearest_pseudo_25 epoch 20/30 loss 0.0465 R@1 0.4882 kept 29763 acc 0.569
+nearest_pseudo_25 epoch 21/30 loss 0.0462 R@1 0.4888 kept 29754 acc 0.569
+nearest_pseudo_25 epoch 22/30 loss 0.0457 R@1 0.4906 kept 29772 acc 0.569
+nearest_pseudo_25 epoch 23/30 loss 0.0456 R@1 0.4874 kept 29784 acc 0.569
+nearest_pseudo_25 epoch 24/30 loss 0.0456 R@1 0.4882 kept 29765 acc 0.568
+nearest_pseudo_25 epoch 25/30 loss 0.0456 R@1 0.4894 kept 29800 acc 0.568
+nearest_pseudo_25 epoch 26/30 loss 0.0451 R@1 0.4876 kept 29786 acc 0.569
+nearest_pseudo_25 epoch 27/30 loss 0.0447 R@1 0.4862 kept 29788 acc 0.568
+nearest_pseudo_25 epoch 28/30 loss 0.0459 R@1 0.4877 kept 29791 acc 0.568
+nearest_pseudo_25 epoch 29/30 loss 0.0451 R@1 0.4861 kept 29774 acc 0.568
+nearest_pseudo_25 epoch 30/30 loss 0.0457 R@1 0.4882 kept 29788 acc 0.567
+labelled_control_25 epoch 1/30 loss 0.0050 R@1 0.4836
+labelled_control_25 epoch 2/30 loss 0.0045 R@1 0.4840
+labelled_control_25 epoch 3/30 loss 0.0045 R@1 0.4850
+labelled_control_25 epoch 4/30 loss 0.0044 R@1 0.4836
+labelled_control_25 epoch 5/30 loss 0.0042 R@1 0.4833
+labelled_control_25 epoch 6/30 loss 0.0041 R@1 0.4837
+labelled_control_25 epoch 7/30 loss 0.0040 R@1 0.4826
+labelled_control_25 epoch 8/30 loss 0.0039 R@1 0.4848
+labelled_control_25 epoch 9/30 loss 0.0037 R@1 0.4837
+labelled_control_25 epoch 10/30 loss 0.0037 R@1 0.4860
+labelled_control_25 epoch 11/30 loss 0.0036 R@1 0.4857
+labelled_control_25 epoch 12/30 loss 0.0035 R@1 0.4870
+labelled_control_25 epoch 13/30 loss 0.0036 R@1 0.4866
+labelled_control_25 epoch 14/30 loss 0.0035 R@1 0.4881
+labelled_control_25 epoch 15/30 loss 0.0034 R@1 0.4855
+labelled_control_25 epoch 16/30 loss 0.0034 R@1 0.4859
+labelled_control_25 epoch 17/30 loss 0.0035 R@1 0.4879
+labelled_control_25 epoch 18/30 loss 0.0033 R@1 0.4878
+labelled_control_25 epoch 19/30 loss 0.0033 R@1 0.4855
+labelled_control_25 epoch 20/30 loss 0.0034 R@1 0.4865
+labelled_control_25 epoch 21/30 loss 0.0033 R@1 0.4866
+labelled_control_25 epoch 22/30 loss 0.0034 R@1 0.4867
+labelled_control_25 epoch 23/30 loss 0.0034 R@1 0.4869
+labelled_control_25 epoch 24/30 loss 0.0034 R@1 0.4865
+labelled_control_25 epoch 25/30 loss 0.0032 R@1 0.4871
+labelled_control_25 epoch 26/30 loss 0.0032 R@1 0.4868
+labelled_control_25 epoch 27/30 loss 0.0033 R@1 0.4864
+labelled_control_25 epoch 28/30 loss 0.0031 R@1 0.4871
+labelled_control_25 epoch 29/30 loss 0.0033 R@1 0.4870
+labelled_control_25 epoch 30/30 loss 0.0033 R@1 0.4867
+nearest_pseudo_50 epoch 1/30 loss 0.0384 R@1 0.5877 kept 15688 acc 0.756
+nearest_pseudo_50 epoch 2/30 loss 0.0451 R@1 0.5848 kept 18975 acc 0.678
+nearest_pseudo_50 epoch 3/30 loss 0.0435 R@1 0.5805 kept 19571 acc 0.665
+nearest_pseudo_50 epoch 4/30 loss 0.0435 R@1 0.5806 kept 19679 acc 0.661
+nearest_pseudo_50 epoch 5/30 loss 0.0417 R@1 0.5757 kept 19785 acc 0.658
+nearest_pseudo_50 epoch 6/30 loss 0.0402 R@1 0.5789 kept 19818 acc 0.656
+nearest_pseudo_50 epoch 7/30 loss 0.0387 R@1 0.5755 kept 19844 acc 0.652
+nearest_pseudo_50 epoch 8/30 loss 0.0365 R@1 0.5828 kept 19854 acc 0.652
+nearest_pseudo_50 epoch 9/30 loss 0.0356 R@1 0.5743 kept 19876 acc 0.649
+nearest_pseudo_50 epoch 10/30 loss 0.0338 R@1 0.5748 kept 19906 acc 0.650
+nearest_pseudo_50 epoch 11/30 loss 0.0331 R@1 0.5753 kept 19903 acc 0.650
+nearest_pseudo_50 epoch 12/30 loss 0.0331 R@1 0.5750 kept 19909 acc 0.649
+nearest_pseudo_50 epoch 13/30 loss 0.0316 R@1 0.5747 kept 19919 acc 0.648
+nearest_pseudo_50 epoch 14/30 loss 0.0299 R@1 0.5706 kept 19930 acc 0.648
+nearest_pseudo_50 epoch 15/30 loss 0.0298 R@1 0.5726 kept 19930 acc 0.648
+nearest_pseudo_50 epoch 16/30 loss 0.0290 R@1 0.5664 kept 19939 acc 0.646
+nearest_pseudo_50 epoch 17/30 loss 0.0285 R@1 0.5712 kept 19942 acc 0.646
+nearest_pseudo_50 epoch 18/30 loss 0.0275 R@1 0.5696 kept 19941 acc 0.647
+nearest_pseudo_50 epoch 19/30 loss 0.0270 R@1 0.5721 kept 19943 acc 0.647
+nearest_pseudo_50 epoch 20/30 loss 0.0265 R@1 0.5708 kept 19951 acc 0.646
+nearest_pseudo_50 epoch 21/30 loss 0.0268 R@1 0.5706 kept 19947 acc 0.647
+nearest_pseudo_50 epoch 22/30 loss 0.0261 R@1 0.5696 kept 19950 acc 0.646
+nearest_pseudo_50 epoch 23/30 loss 0.0255 R@1 0.5697 kept 19950 acc 0.646
+nearest_pseudo_50 epoch 24/30 loss 0.0257 R@1 0.5694 kept 19948 acc 0.646
+nearest_pseudo_50 epoch 25/30 loss 0.0254 R@1 0.5691 kept 19949 acc 0.646
+nearest_pseudo_50 epoch 26/30 loss 0.0250 R@1 0.5725 kept 19953 acc 0.645
+nearest_pseudo_50 epoch 27/30 loss 0.0249 R@1 0.5675 kept 19951 acc 0.646
+nearest_pseudo_50 epoch 28/30 loss 0.0258 R@1 0.5708 kept 19953 acc 0.646
+nearest_pseudo_50 epoch 29/30 loss 0.0250 R@1 0.5707 kept 19950 acc 0.646
+nearest_pseudo_50 epoch 30/30 loss 0.0244 R@1 0.5694 kept 19954 acc 0.646
+labelled_control_50 epoch 1/30 loss 0.0020 R@1 0.5863
+labelled_control_50 epoch 2/30 loss 0.0018 R@1 0.5878
+labelled_control_50 epoch 3/30 loss 0.0017 R@1 0.5857
+labelled_control_50 epoch 4/30 loss 0.0018 R@1 0.5824
+labelled_control_50 epoch 5/30 loss 0.0017 R@1 0.5838
+labelled_control_50 epoch 6/30 loss 0.0017 R@1 0.5852
+labelled_control_50 epoch 7/30 loss 0.0016 R@1 0.5864
+labelled_control_50 epoch 8/30 loss 0.0015 R@1 0.5863
+labelled_control_50 epoch 9/30 loss 0.0015 R@1 0.5879
+labelled_control_50 epoch 10/30 loss 0.0014 R@1 0.5859
+labelled_control_50 epoch 11/30 loss 0.0014 R@1 0.5843
+labelled_control_50 epoch 12/30 loss 0.0014 R@1 0.5827
+labelled_control_50 epoch 13/30 loss 0.0014 R@1 0.5840
+labelled_control_50 epoch 14/30 loss 0.0013 R@1 0.5849
+labelled_control_50 epoch 15/30 loss 0.0013 R@1 0.5856
+labelled_control_50 epoch 16/30 loss 0.0013 R@1 0.5879
+labelled_control_50 epoch 17/30 loss 0.0013 R@1 0.5866
+labelled_control_50 epoch 18/30 loss 0.0012 R@1 0.5851
+labelled_control_50 epoch 19/30 loss 0.0013 R@1 0.5846
+labelled_control_50 epoch 20/30 loss 0.0012 R@1 0.5851
+labelled_control_50 epoch 21/30 loss 0.0013 R@1 0.5871
+labelled_control_50 epoch 22/30 loss 0.0013 R@1 0.5847
+labelled_control_50 epoch 23/30 loss 0.0012 R@1 0.5871
+labelled_control_50 epoch 24/30 loss 0.0015 R@1 0.5837
+labelled_control_50 epoch 25/30 loss 0.0016 R@1 0.5868
+labelled_control_50 epoch 26/30 loss 0.0016 R@1 0.5875
+labelled_control_50 epoch 27/30 loss 0.0016 R@1 0.5851
+labelled_control_50 epoch 28/30 loss 0.0016 R@1 0.5863
+labelled_control_50 epoch 29/30 loss 0.0016 R@1 0.5873
+labelled_control_50 epoch 30/30 loss 0.0015 R@1 0.5842
+Exercise 3 done in 1180 s
+kmeans_pseudo_25 epoch 1/30 loss 0.0573 R@1 0.4841 kept 26110 acc 0.578
+kmeans_pseudo_25 epoch 2/30 loss 0.0534 R@1 0.4812 kept 27966 acc 0.547
+kmeans_pseudo_25 epoch 3/30 loss 0.0535 R@1 0.4824 kept 28465 acc 0.541
+kmeans_pseudo_25 epoch 4/30 loss 0.0518 R@1 0.4788 kept 28640 acc 0.524
+kmeans_pseudo_25 epoch 5/30 loss 0.0505 R@1 0.4808 kept 29443 acc 0.525
+kmeans_pseudo_25 epoch 6/30 loss 0.0528 R@1 0.4783 kept 29698 acc 0.500
+kmeans_pseudo_25 epoch 7/30 loss 0.0531 R@1 0.4783 kept 29998 acc 0.484
+kmeans_pseudo_25 epoch 8/30 loss 0.0474 R@1 0.4800 kept 29438 acc 0.497
+kmeans_pseudo_25 epoch 9/30 loss 0.0487 R@1 0.4824 kept 29706 acc 0.501
+kmeans_pseudo_25 epoch 10/30 loss 0.0476 R@1 0.4809 kept 29658 acc 0.508
+kmeans_pseudo_25 epoch 11/30 loss 0.0466 R@1 0.4778 kept 29421 acc 0.502
+kmeans_pseudo_25 epoch 12/30 loss 0.0477 R@1 0.4797 kept 29998 acc 0.492
+kmeans_pseudo_25 epoch 13/30 loss 0.0480 R@1 0.4793 kept 29998 acc 0.480
+kmeans_pseudo_25 epoch 14/30 loss 0.0451 R@1 0.4802 kept 29444 acc 0.500
+kmeans_pseudo_25 epoch 15/30 loss 0.0474 R@1 0.4790 kept 29998 acc 0.469
+kmeans_pseudo_25 epoch 16/30 loss 0.0444 R@1 0.4821 kept 29731 acc 0.492
+kmeans_pseudo_25 epoch 17/30 loss 0.0473 R@1 0.4762 kept 29998 acc 0.483
+kmeans_pseudo_25 epoch 18/30 loss 0.0430 R@1 0.4771 kept 29697 acc 0.492
+kmeans_pseudo_25 epoch 19/30 loss 0.0436 R@1 0.4783 kept 29743 acc 0.489
+kmeans_pseudo_25 epoch 20/30 loss 0.0426 R@1 0.4798 kept 29453 acc 0.502
+kmeans_pseudo_25 epoch 21/30 loss 0.0450 R@1 0.4785 kept 29998 acc 0.485
+kmeans_pseudo_25 epoch 22/30 loss 0.0457 R@1 0.4795 kept 29721 acc 0.485
+kmeans_pseudo_25 epoch 23/30 loss 0.0422 R@1 0.4811 kept 29778 acc 0.498
+kmeans_pseudo_25 epoch 24/30 loss 0.0441 R@1 0.4778 kept 29998 acc 0.485
+kmeans_pseudo_25 epoch 25/30 loss 0.0428 R@1 0.4774 kept 29610 acc 0.495
+kmeans_pseudo_25 epoch 26/30 loss 0.0432 R@1 0.4786 kept 29744 acc 0.501
+kmeans_pseudo_25 epoch 27/30 loss 0.0448 R@1 0.4795 kept 29998 acc 0.464
+kmeans_pseudo_25 epoch 28/30 loss 0.0429 R@1 0.4797 kept 29998 acc 0.500
+kmeans_pseudo_25 epoch 29/30 loss 0.0449 R@1 0.4802 kept 29998 acc 0.480
+kmeans_pseudo_25 epoch 30/30 loss 0.0433 R@1 0.4798 kept 29793 acc 0.482
+kmeans_pseudo_50 epoch 1/30 loss 0.0402 R@1 0.5832 kept 16303 acc 0.691
+kmeans_pseudo_50 epoch 2/30 loss 0.0402 R@1 0.5794 kept 18264 acc 0.613
+kmeans_pseudo_50 epoch 3/30 loss 0.0442 R@1 0.5784 kept 19804 acc 0.580
+kmeans_pseudo_50 epoch 4/30 loss 0.0427 R@1 0.5686 kept 20002 acc 0.561
+kmeans_pseudo_50 epoch 5/30 loss 0.0395 R@1 0.5743 kept 19860 acc 0.556
+kmeans_pseudo_50 epoch 6/30 loss 0.0387 R@1 0.5724 kept 20002 acc 0.566
+kmeans_pseudo_50 epoch 7/30 loss 0.0363 R@1 0.5660 kept 20002 acc 0.586
+kmeans_pseudo_50 epoch 8/30 loss 0.0359 R@1 0.5695 kept 20002 acc 0.576
+kmeans_pseudo_50 epoch 9/30 loss 0.0363 R@1 0.5657 kept 20002 acc 0.558
+kmeans_pseudo_50 epoch 10/30 loss 0.0336 R@1 0.5671 kept 20002 acc 0.557
+kmeans_pseudo_50 epoch 11/30 loss 0.0332 R@1 0.5640 kept 20002 acc 0.551
+kmeans_pseudo_50 epoch 12/30 loss 0.0340 R@1 0.5621 kept 20002 acc 0.572
+kmeans_pseudo_50 epoch 13/30 loss 0.0326 R@1 0.5667 kept 20002 acc 0.583
+kmeans_pseudo_50 epoch 14/30 loss 0.0329 R@1 0.5632 kept 20002 acc 0.550
+kmeans_pseudo_50 epoch 15/30 loss 0.0313 R@1 0.5642 kept 20002 acc 0.557
+kmeans_pseudo_50 epoch 16/30 loss 0.0312 R@1 0.5645 kept 20002 acc 0.561
+kmeans_pseudo_50 epoch 17/30 loss 0.0311 R@1 0.5630 kept 20002 acc 0.547
+kmeans_pseudo_50 epoch 18/30 loss 0.0307 R@1 0.5618 kept 20002 acc 0.566
+kmeans_pseudo_50 epoch 19/30 loss 0.0297 R@1 0.5625 kept 20002 acc 0.584
+kmeans_pseudo_50 epoch 20/30 loss 0.0292 R@1 0.5622 kept 20002 acc 0.576
+kmeans_pseudo_50 epoch 21/30 loss 0.0271 R@1 0.5618 kept 20002 acc 0.555
+kmeans_pseudo_50 epoch 22/30 loss 0.0275 R@1 0.5597 kept 20002 acc 0.568
+kmeans_pseudo_50 epoch 23/30 loss 0.0281 R@1 0.5598 kept 20002 acc 0.551
+kmeans_pseudo_50 epoch 24/30 loss 0.0268 R@1 0.5618 kept 20002 acc 0.563
+kmeans_pseudo_50 epoch 25/30 loss 0.0294 R@1 0.5634 kept 20002 acc 0.542
+kmeans_pseudo_50 epoch 26/30 loss 0.0274 R@1 0.5615 kept 20002 acc 0.562
+kmeans_pseudo_50 epoch 27/30 loss 0.0280 R@1 0.5629 kept 20002 acc 0.569
+kmeans_pseudo_50 epoch 28/30 loss 0.0303 R@1 0.5603 kept 20002 acc 0.547
+kmeans_pseudo_50 epoch 29/30 loss 0.0279 R@1 0.5622 kept 20002 acc 0.571
+kmeans_pseudo_50 epoch 30/30 loss 0.0281 R@1 0.5614 kept 20002 acc 0.554
+Exercise bonus done in 411 s

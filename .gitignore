@@ -237,3 +237,8 @@ Lab1/data/
 
 # Preserve the Lab 2 run log.
 !Lab2/artifacts/**/*.log
+/Lab3/report/
+Lab3/artifacts/checkpoints/
+
+# Preserve the Lab 3 run log.
+!Lab3/artifacts/**/*.log

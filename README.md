@@ -19,6 +19,17 @@ without `torch.compile`, measures ResNet152 for the 4 GB GPU question, and
 implements manual int8/int16 affine quantization. Int8 weights make the model
 3.98 times smaller and cost 0.12 points of validation accuracy.
 
+## Lab 3: Semi-Supervised Learning
+
+See the [Lab 3 instructions](Lab3/Instructions.txt) and the
+[reproduction guide and results](Lab3/README.md). The lab keeps 25% or 50%
+of the labels of the Lab 1 split. It trains supervised baselines, MixMatch, a
+contrastive distance-based network with k-NN, and nearest-neighbour and
+k-means pseudo-labels, each with a labelled-only control. Test accuracy is
+56.73%, 66.06% and 73.23% with 25%, 50% and 100% of the labels. The best
+semi-supervised gain was +0.67 test points at 25%, from nearest-labelled
+pseudo-labels. Lab 3 checkpoints are not committed.
+
 Checkpoint `.pt` files are stored with **Git LFS**. After cloning:
 
 ```bash
