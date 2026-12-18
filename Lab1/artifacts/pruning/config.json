@@ -37,7 +37,13 @@
       "model.py": "e8894d0412a1aad80e8c3cb09a2e85a7b134f6f7e95fc9e19e3fe6f89a5b15e6",
       "train.py": "f84f224fdaccf240277a7c84740d5813e7748ffebff64e634f5bec27f86b4e33",
       "pruning.py": "a6719b8674ae197556deb6d4bad6a2705953cfa1f408788fc326f63787f6c5c8"
-    }
+    },
+    "source_sha256_after_ruff_format": {
+      "model.py": "6bbc3d09bb812981538e1035eff7e5755f60a8538a5a80ae8f92e8449de4143a",
+      "train.py": "995ee80b3d3437a96c09c1af75fe63cf60cc769117278b51f6d85884d91d8edd",
+      "pruning.py": "e3bd2887e91365ecdc3337633aebb56fbe3c55a4ea8fbdc210e759e318b30613"
+    },
+    "source_sha256_note": "Hashes of the same files after ruff formatting (commit ef043af). Formatting only: syntax trees are unchanged except for trailing whitespace in one pruning.py docstring. source_sha256 above records the code that produced these results."
   },
   "baseline_validation": {
     "loss": 1.0784539737701415,
