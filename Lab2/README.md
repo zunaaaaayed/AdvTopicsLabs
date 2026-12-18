@@ -1,11 +1,11 @@
 # Lab 2: quantization of the CIFAR100 model
 
 Run these commands from the repository root. The assignment text is in
-`Lab2/Instruction.txt`. The work is implemented in the supplied file
-`Lab2/quantization.py`. Its three original imports and the exercise text are
-kept. The model, the saved train/validation split, the data loaders, `evaluate`,
+`Lab2/Instruction.txt`. The supplied file `Lab2/quantization.py` is the entry
+point. It keeps its three original imports and the exercise text, and calls the
+modules in `Lab2/src/`. The model, the saved train/validation split, the data loaders, `evaluate`,
 `seed_everything` and `environment_info` are imported from `Lab1/src/model.py`
-rather than copied. The report is `Lab2/Md_Zunayedul_Islam_Quantization.pdf`.
+rather than copied. The report is `Lab2/Lab2-Report.pdf`.
 
 ## Environment
 
@@ -184,15 +184,31 @@ for int16 (2.00 times smaller).
 
 ## Files
 
-- `quantization.py`: the implementation and the exercise text.
+- `quantization.py`: exercise text, command-line interface, baseline check and
+  run configuration.
+- `src/common.py`: paths, the Lab 1 helpers it re-exports, dtypes and CSV output.
+- `src/benchmark.py`: `measure()`: accuracy, size and latency of a converted model.
+- `src/hardware.py`: CPU flags, oneDNN ISA and GPU description.
+- `src/float_formats.py`: Exercise 1, the ConvNet grid and ResNet152 with its
+  GPU memory sweep.
+- `src/linear_quant.py`: Exercise 2, the affine quantizer, error statistics,
+  quantized checkpoint and storage accounting.
 - `artifacts/config.json`: arguments, versions, hardware, CPU flags, oneDNN
   ISA, the baseline check and SHA256 hashes.
 - `artifacts/exercise1_results.{json,csv}`, `artifacts/exercise1_resnet152.{json,csv}`,
   `artifacts/exercise2_results.json`, `artifacts/exercise2_layers.csv`: the measurements.
 - `artifacts/cpu_repeats/run{2,3}/`: the repeated CPU grids.
 - `artifacts/run.log`: console output of the main run.
-- `Md_Zunayedul_Islam_Quantization.pdf`: the report. Its LaTeX source is kept
-  locally in `Lab2/report/`, as for Lab 1.
+- `Lab2-Report.pdf`: the report, in Times (Times New Roman
+  when available, otherwise URW Nimbus Roman) with Inconsolata for code. Its
+  LaTeX source is kept locally in `Lab2/report/`, as for Lab 1.
+
+The saved measurements were produced by the single-file version of
+`quantization.py` in commit `ae6b482`. The code was later split into `src/`
+modules without changing behaviour. Rerunning Exercise 2 gives byte-identical
+`exercise2_results.json` and `exercise2_layers.csv`. A short Exercise 1 run
+gives identical accuracies and the same result fields. New runs record SHA256
+hashes of all Lab 2 sources in `config.json`.
 
 ## Open point
 
