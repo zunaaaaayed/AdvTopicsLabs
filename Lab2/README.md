@@ -151,9 +151,12 @@ GPU peak allocated memory in eager mode, steady / first call (MB):
 | 128 | 1692 / 3547 | 864 / 1532 | 864 / 1532 |
 | 256 | 3105 / 4988 | 1570 / 2906 | 1570 / 2906 |
 
-On a 4 GB GPU, use **float16 with `torch.compile`** and a batch size of 16–64.
-Bfloat16 is equivalent but needs an Ampere or newer GPU for tensor-core
-arithmetic.
+On a 4 GB GPU, use **float16 with `torch.compile`** at batch size 32. That
+configuration was measured: 20.26 ms per batch, with a 457 MB peak that includes
+compilation and CUDA-graph capture. Compiled memory was measured only at batch
+sizes 1 and 32; the eager sweep suggests batch 64 also fits, but this was not
+verified for the compiled model. Bfloat16 is equivalent but needs an Ampere or
+newer GPU for tensor-core arithmetic.
 
 ### Exercise 2: affine quantization (`exercise2_results.json`, `exercise2_layers.csv`)
 
