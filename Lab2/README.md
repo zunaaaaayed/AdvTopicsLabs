@@ -213,9 +213,12 @@ modules without changing behaviour. Rerunning Exercise 2 gives byte-identical
 gives identical accuracies and the same result fields. New runs record SHA256
 hashes of all Lab 2 sources in `config.json`.
 
-## Open point
+## Notation and scope
 
-The starter file imports `torch.export.Dim`, `Compose` and `ToTensor`. These
-imports are kept, but Exercises 1–2 do not use them. The provided
-instructions end after Exercise 2, so any later export or quantization-API
-exercise is not included.
+The quantizer follows the Course 3 lecture slides (Model compression:
+Quantization): `r = S(q - z)` (slide 18), `S = (r_max - r_min)/(q_max - q_min)`
+(slide 19) and `z = round(q_min - r_min/S)` in the same integer type as `q`
+(slide 20), with `r = W` and `q = Q`. Clamping z and Q is an addition that
+only guards the ends of the range. The starter file imports `torch.export.Dim`,
+`Compose` and `ToTensor`; these imports are kept but unused, because neither
+the instructions nor the slides contain an export exercise.
