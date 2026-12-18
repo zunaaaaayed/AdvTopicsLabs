@@ -1,0 +1,104 @@
+[
+  {
+    "method": "contrastive_scratch",
+    "ratio": 0.25,
+    "labelled": 10002,
+    "best_epoch": 197,
+    "train_seconds": 721.8691677099996,
+    "k_candidates": [
+      1,
+      3,
+      5,
+      7,
+      10,
+      15,
+      20,
+      30,
+      50
+    ],
+    "val_knn_accuracy": {
+      "1": 0.4669,
+      "3": 0.4719,
+      "5": 0.473,
+      "7": 0.4762,
+      "10": 0.4776,
+      "15": 0.4786,
+      "20": 0.4796,
+      "30": 0.4796,
+      "50": 0.4794
+    },
+    "val_recall_at_1": 0.41609999537467957,
+    "selected_k": 20,
+    "val_knn_accuracy_selected": 0.4796,
+    "test_knn_accuracy": 0.4829,
+    "test_recall_at_1": 0.4098999798297882
+  },
+  {
+    "method": "contrastive_scratch",
+    "ratio": 0.5,
+    "labelled": 19998,
+    "best_epoch": 196,
+    "train_seconds": 756.0996226259995,
+    "k_candidates": [
+      1,
+      3,
+      5,
+      7,
+      10,
+      15,
+      20,
+      30,
+      50
+    ],
+    "val_knn_accuracy": {
+      "1": 0.5424,
+      "3": 0.5484,
+      "5": 0.5517,
+      "7": 0.5529,
+      "10": 0.5566,
+      "15": 0.5574,
+      "20": 0.559,
+      "30": 0.5573,
+      "50": 0.5579
+    },
+    "val_recall_at_1": 0.4936999976634979,
+    "selected_k": 20,
+    "val_knn_accuracy_selected": 0.559,
+    "test_knn_accuracy": 0.5739,
+    "test_recall_at_1": 0.505899965763092
+  },
+  {
+    "method": "contrastive_scratch",
+    "ratio": 1.0,
+    "labelled": 40000,
+    "best_epoch": 195,
+    "train_seconds": 1011.4993389439987,
+    "k_candidates": [
+      1,
+      3,
+      5,
+      7,
+      10,
+      15,
+      20,
+      30,
+      50
+    ],
+    "val_knn_accuracy": {
+      "1": 0.6092,
+      "3": 0.6239,
+      "5": 0.6299,
+      "7": 0.6328,
+      "10": 0.6363,
+      "15": 0.635,
+      "20": 0.6369,
+      "30": 0.6371,
+      "50": 0.637
+    },
+    "val_recall_at_1": 0.5681999921798706,
+    "selected_k": 30,
+    "val_knn_accuracy_selected": 0.6371,
+    "test_knn_accuracy": 0.6452,
+    "test_recall_at_1": 0.5723999738693237
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "method": "supervised",
+    "ratio": 1.0,
+    "labelled": 40000,
+    "unlabelled": 0,
+    "best_epoch": 176,
+    "val_accuracy": 0.733,
+    "test_accuracy": 0.7267,
+    "train_seconds": 1850.2135561190007,
+    "source": "retrained in Lab 3 (Lab 1 recipe, 200 epochs, 40,000 labels)"
+  },
+  {
+    "method": "supervised",
+    "ratio": 1.0,
+    "labelled": 40000,
+    "unlabelled": 0,
+    "best_epoch": null,
+    "val_accuracy": 0.7361,
+    "test_accuracy": 0.7323,
+    "train_seconds": null,
+    "source": "Lab 1 baseline (reference)"
+  }
+]

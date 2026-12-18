@@ -39,7 +39,25 @@ git lfs pull   # Lab 1 baseline checkpoint and split
 
 # MixMatch learning-rate sweep at 25% (needs the Exercise 0 checkpoints).
 .venv/bin/python Lab3/mixmatch_sweep.py
+
+# 100% classifier retrained with the Lab 1 recipe, and the Exercise 2
+# embedding trained from scratch (lr chosen by the pilots below).
+.venv/bin/python Lab3/semi_supervised.py --exercise 0-full
+.venv/bin/python Lab3/semi_supervised.py --exercise 2-scratch --scratch-lr 0.2
+
+# From-scratch learning-rate pilots: 25%, 30 epochs, validation only.
+for lr in 0.01 0.05 0.1 0.2 0.4 0.8; do
+  .venv/bin/python Lab3/semi_supervised.py --exercise 2-scratch --scratch-ratios 0.25 \
+    --scratch-epochs 30 --scratch-lr $lr --output-dir Lab3/artifacts/scratch_pilot/lr$lr \
+    --subset-dir Lab3/artifacts/subsets
+done
 ```
+
+The `0-full` and `2-scratch` options were added after the main run. The source
+hashes in `config_0_1_2_3_bonus.json` and `mixmatch_sweep/config_mixmatch_sweep.json`
+therefore match `semi_supervised.py` as of commit `b021c32`. Every other file
+is unchanged. `config_0-full.json` and `config_2-scratch.json` record the
+current version.
 
 Checkpoints are written to `artifacts/checkpoints/`. They total 280 MB and are
 not committed, because the repository's Git LFS quota is used by Lab 1. Every
@@ -65,8 +83,10 @@ with deterministic algorithms.
   the control mixes labelled images with each other; for Exercise 3, it
   continues contrastive training on the labelled images.
 - **Exercise 0:** ConvNet from scratch, with the Lab 1 recipe (200 epochs, batch
-  128, SGD lr 0.1, momentum 0.9, weight decay 5e-4, cosine). The 100% model is
-  the Lab 1 baseline. The script checks that it reproduces 73.61% / 73.23%.
+  128, SGD lr 0.1, momentum 0.9, weight decay 5e-4, cosine), at 25%, 50% and
+  100%. The Lab 1 baseline is evaluated as a reference. The script checks that it
+  reproduces 73.61% / 73.23%. It is also the starting point of the 100%
+  embedding.
 - **Exercise 1:** from the baseline. 100 epochs of `len(unlabelled)//128`
   steps, K = 5 augmented views averaged in eval mode without gradient,
   λ ~ U(0.7, 0.95) per sample towards the labelled image, no sharpening,
@@ -75,7 +95,10 @@ with deterministic algorithms.
   `Linear(512, 512)` and L2 normalisation. Supplied `MNSampler` (32 classes x 8
   images), supplied contrastive loss (margins 0.8 / 0.5), 100 epochs, lr 0.01.
   Selection uses validation Recall@1. The k-NN vote uses the labelled
-  embeddings, with k in {1, 3, 5, 7, 10, 15, 20, 30, 50}.
+  embeddings, with k in {1, 3, 5, 7, 10, 15, 20, 30, 50}. The from-scratch
+  variant uses random initialisation, 200 epochs (as many images as the
+  classifier) and lr 0.2, chosen among {0.01, 0.05, 0.1, 0.2, 0.4, 0.8} on
+  validation Recall@1 by the 30-epoch pilots at 25%.
 - **Exercise 3 / bonus:** from the Exercise 2 model. 30 epochs of 156 steps,
   lr 0.005, with 32 classes x (4 labelled + 4 pseudo-labelled) per batch. Pseudo-labels
   are recomputed every epoch from the nearest labelled embedding when the
@@ -95,9 +118,12 @@ comes from a single seed. GPU: NVIDIA RTX 4000 Ada Generation; PyTorch
 |---|---:|---:|---:|
 | 25% | 10,002 | 56.57% | 56.73% |
 | 50% | 19,998 | 66.35% | 66.06% |
-| 100% | 40,000 | 73.61% | 73.23% |
+| 100% (retrained, `exercise0_full_results.json`) | 40,000 | 73.30% | 72.67% |
+| 100% (Lab 1 model, reference) | 40,000 | 73.61% | 73.23% |
 
-Halving the labels costs 7.17 test points, and keeping a quarter costs 16.50 points.
+Halving the labels costs 6.61 test points, and keeping a quarter costs 15.94 points.
+The two 100% models (same recipe) differ by 0.56 test points, which gives an
+idea of the run-to-run variation.
 
 ### Exercise 1: MixMatch (`exercise1_results.json`, `mixmatch_sweep/`)
 
@@ -120,13 +146,21 @@ MixMatch or higher. The sweep's `config_mixmatch_sweep.json` shows the
 default `mixmatch_lr`. The learning rate actually used is the `lr` column of
 `mixmatch_sweep_results.csv`.
 
-### Exercise 2: contrastive embedding and k-NN (`exercise2_results.json`)
+### Exercise 2: contrastive embedding and k-NN (`exercise2_results.json`, `exercise2_scratch_results.json`)
 
-| Labels | Val. R@1 | Test R@1 | k | Val. k-NN | Test k-NN | Classifier test |
-|---|---:|---:|---:|---:|---:|---:|
-| 25% | 48.61% | 49.29% | 10 | 56.50% | 56.40% | 56.73% |
-| 50% | 58.81% | 58.98% | 3 | 65.21% | 65.23% | 66.06% |
-| 100% | 66.77% | 66.97% | 15 | 72.68% | 72.73% | 73.23% |
+| Labels | Init. | Val. R@1 | Test R@1 | k | Val. k-NN | Test k-NN | Classifier test |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 25% | baseline layers | 48.61% | 49.29% | 10 | 56.50% | 56.40% | 56.73% |
+| 50% | baseline layers | 58.81% | 58.98% | 3 | 65.21% | 65.23% | 66.06% |
+| 100% | Lab 1 layers | 66.77% | 66.97% | 15 | 72.68% | 72.73% | 72.67% |
+| 25% | scratch | 41.61% | 40.99% | 20 | 47.96% | 48.29% | 56.73% |
+| 50% | scratch | 49.37% | 50.59% | 20 | 55.90% | 57.39% | 66.06% |
+| 100% | scratch | 56.82% | 57.24% | 30 | 63.71% | 64.52% | 72.67% |
+
+From scratch, with the same number of training images as the classifier, the
+distance-based model is 8.2–8.7 test points below the classifier at every
+ratio. Pilot validation R@1 at 25% (30 epochs): lr 0.01 18.55%, 0.05 22.87%,
+0.1 24.78%, **0.2 27.52%**, 0.4 26.80%, 0.8 23.06%.
 
 ### Exercise 3 and bonus: pseudo-labels (`exercise3_results.json`, `bonus_results.json`)
 
@@ -165,4 +199,7 @@ kept about 98–99%, and accuracy dropped to the plain k-NN level.
 - `artifacts/*_results.json|csv`: one file per exercise.
 - `artifacts/histories/*.csv`: per-epoch training loss, validation metrics,
   active pairs and pseudo-label statistics of every run.
-- `artifacts/run.log`, `artifacts/mixmatch_sweep.log`: console output.
+- `artifacts/config_0-full.json`, `artifacts/config_2-scratch.json`: the same
+  record for the two later runs. `artifacts/scratch_pilot/`: the pilots.
+- `artifacts/run.log`, `run_0-full.log`, `run_2-scratch.log`,
+  `mixmatch_sweep.log`, `scratch_pilot.log`: console output.

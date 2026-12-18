@@ -1,0 +1,2 @@
+method,ratio,labelled,best_epoch,train_seconds,val_recall_at_1,selected_k,val_knn_accuracy_selected,test_knn_accuracy,test_recall_at_1
+contrastive_scratch,0.25,10002,28,109.44722490300046,0.2305999994277954,30,0.3004,0.3082,0.23070000112056732

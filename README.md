@@ -26,9 +26,11 @@ See the [Lab 3 instructions](Lab3/Instructions.txt) and the
 of the labels of the Lab 1 split. It trains supervised baselines, MixMatch, a
 contrastive distance-based network with k-NN, and nearest-neighbour and
 k-means pseudo-labels, each with a labelled-only control. Test accuracy is
-56.73%, 66.06% and 73.23% with 25%, 50% and 100% of the labels. The best
-semi-supervised gain was +0.67 test points at 25%, from nearest-labelled
-pseudo-labels. Lab 3 checkpoints are not committed.
+56.73%, 66.06% and 72.67% with 25%, 50% and 100% of the labels. A
+distance-based network trained from scratch is about 8 points below the
+classifier at every ratio. The best semi-supervised gain was +0.67 test
+points at 25%, from nearest-labelled pseudo-labels. Lab 3 checkpoints are not
+committed.
 
 Checkpoint `.pt` files are stored with **Git LFS**. After cloning:
 

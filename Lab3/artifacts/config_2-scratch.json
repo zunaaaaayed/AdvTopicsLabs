@@ -1,0 +1,81 @@
+{
+  "exercise": "2-scratch",
+  "output_dir": "/autofs/unitytravail/travail/mdzislam/assignments/AdvTopicsLabs/Lab3/artifacts",
+  "data_dir": "/autofs/unitytravail/travail/mdzislam/assignments/AdvTopicsLabs/Lab1/data",
+  "split": "/autofs/unitytravail/travail/mdzislam/assignments/AdvTopicsLabs/Lab1/artifacts/baseline/train_val_split.pt",
+  "baseline": "/autofs/unitytravail/travail/mdzislam/assignments/AdvTopicsLabs/Lab1/artifacts/baseline/best_model_params.pt",
+  "subset_dir": null,
+  "download": false,
+  "seed": 42,
+  "batch_size": 128,
+  "epochs": 200,
+  "lr": 0.1,
+  "mixmatch_epochs": 100,
+  "mixmatch_lr": 0.01,
+  "mixmatch_k": 5,
+  "mixmatch_temperature": 1.0,
+  "lambda_min": 0.7,
+  "lambda_max": 0.95,
+  "cls_per_batch": 32,
+  "sample_per_cls": 8,
+  "embedding_epochs": 100,
+  "embedding_lr": 0.01,
+  "scratch_epochs": 200,
+  "scratch_lr": 0.2,
+  "scratch_ratios": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "ssl_epochs": 30,
+  "ssl_lr": 0.005,
+  "pseudo_per_cls": 4,
+  "pseudo_threshold": 0.8,
+  "kmeans_clusters": 100,
+  "kmeans_iterations": 50,
+  "knn_k": [
+    1,
+    3,
+    5,
+    7,
+    10,
+    15,
+    20,
+    30,
+    50
+  ],
+  "exercises": [
+    "2-scratch"
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "device": "NVIDIA RTX 4000 Ada Generation",
+    "packages": {
+      "numpy": "2.2.4",
+      "pillow": "12.3.0",
+      "torchmetrics": "1.9.0",
+      "matplotlib": "3.10.1"
+    },
+    "source_sha256": {
+      "model.py": "6bbc3d09bb812981538e1035eff7e5755f60a8538a5a80ae8f92e8449de4143a",
+      "train.py": "995ee80b3d3437a96c09c1af75fe63cf60cc769117278b51f6d85884d91d8edd",
+      "pruning.py": "e3bd2887e91365ecdc3337633aebb56fbe3c55a4ea8fbdc210e759e318b30613"
+    }
+  },
+  "baseline_sha256": "d1d2732a9b3d7253dabfcfa9fdc063b5b82abdd6591b6040cb6cb489edb08b96",
+  "split_sha256": "4c07845bd99c4b3c5a32247d7dc8a48a0ae028038115c0488ac5dc6f2af6f445",
+  "lab3_source_sha256": {
+    "semi_supervised.py": "27bce211841027ce5ecabfe0997166849ec290d5e22f8ae07669dc1fa339067e",
+    "dataset.py": "43eaf81fddcaa2ec0d589088d128021e815d828a86758c8272299f35049882f4",
+    "losses.py": "0918774ce7e189baf209a9b18171837a36f3b4605c8b47fa7cc4fa914de83a4e",
+    "metrics.py": "d44dd14a0e3157957201ddd206604ad3d693c0fa42139c93e7b339caec216e11",
+    "src/classification.py": "af74d7a556019ee45201127530f4e53ff4d07c3cb9a1e4cf693716b9e156b208",
+    "src/common.py": "983cd2a107d9ecd65ebb59094637fcd57a106e91f195f3479886c8648aadf444",
+    "src/metric_learning.py": "2934cbe990daf7cf189373f3c6473ca41fb7ea206254bfe30664c3d84cf5c988"
+  },
+  "selection": "validation (Lab 1 split) selects epochs and k; test is reported only",
+  "determinism": "Lab 1 seed_everything before every run"
+}

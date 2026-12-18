@@ -65,7 +65,7 @@ class Runner:
                 ratio,
                 self.args.data_dir,
                 self.args.split,
-                self.output / "subsets",
+                Path(self.args.subset_dir or self.output / "subsets"),
                 self.args.seed,
                 "cuda",
                 self.args.download,
@@ -170,6 +170,26 @@ def exercise0(run):
     run.finish("exercise0", rows)
 
 
+def exercise0_full(run):
+    """Retrain the 100% model with the same recipe instead of reusing Lab 1's."""
+    args, data = run.args, run.data(1.0)
+    generator, _ = run.start()
+    model = ConvNet().cuda()
+    began = time.perf_counter()
+    history, best = classification.train_supervised(
+        model, data, args.epochs, args.lr, args.batch_size, generator, "baseline 100%"
+    )
+    seconds = time.perf_counter() - began
+    run.save(model, "baseline_100_retrained", history)
+    row = classifier_row(model, data, "supervised", 1.0, best, seconds)
+    row["source"] = "retrained in Lab 3 (Lab 1 recipe, 200 epochs, 40,000 labels)"
+    lab1 = classifier_row(
+        run.classifier("baseline_100"), data, "supervised", 1.0, None, None
+    )
+    lab1["source"] = "Lab 1 baseline (reference)"
+    run.finish("exercise0_full", [row, lab1])
+
+
 """
 Exercise 1: semi-supervised learning with MixMatch
 Implement the MixMatch method as illustrated in the course. As a reminder, you must create a batch composed of (1)
@@ -272,6 +292,39 @@ def exercise2(run):
     run.finish("exercise2", rows)
 
 
+def exercise2_scratch(run):
+    """Exercise 2 with a randomly initialised network instead of the baseline's
+    convolutional layers. Same sampler and loss; an epoch is len(labelled)//256
+    steps, so 200 epochs show as many images as the 200-epoch classifier."""
+    args, rows = run.args, []
+    for ratio in args.scratch_ratios:
+        data = run.data(ratio)
+        generator, rng = run.start()
+        model = EmbeddingNet(ConvNet()).cuda()
+        steps = len(data.labelled_idx) // (args.cls_per_batch * args.sample_per_cls)
+        began = time.perf_counter()
+        history, best = metric_learning.train_embedding(
+            model,
+            data,
+            args,
+            "labelled",
+            f"embedding scratch {tag(ratio)}%",
+            generator,
+            rng,
+            args.scratch_epochs,
+            args.scratch_lr,
+            steps,
+        )
+        seconds = time.perf_counter() - began
+        run.save(model, f"embedding_scratch_{tag(ratio)}", history)
+        rows.append(
+            embedding_row(
+                model, data, "contrastive_scratch", ratio, best, seconds, args.knn_k
+            )
+        )
+    run.finish("exercise2_scratch", rows)
+
+
 """
 Exercise 3: distance-based semi-supervised learning
 For each configuration, fine-tune the corresponding pre-trained model by generating pseudo labels for unlabelled
@@ -349,8 +402,10 @@ def bonus(run):
 
 EXERCISES = {
     "0": exercise0,
+    "0-full": exercise0_full,
     "1": exercise1,
     "2": exercise2,
+    "2-scratch": exercise2_scratch,
     "3": exercise3,
     "bonus": bonus,
 }
@@ -369,6 +424,9 @@ def parse_args():
     parser.add_argument(
         "--baseline", default=str(LAB1 / "artifacts/baseline/best_model_params.pt")
     )
+    parser.add_argument(
+        "--subset-dir", default=None, help="default: <output-dir>/subsets"
+    )
     parser.add_argument("--download", action="store_true")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--batch-size", type=int, default=128)
@@ -384,6 +442,11 @@ def parse_args():
     parser.add_argument("--sample-per-cls", type=int, default=8)
     parser.add_argument("--embedding-epochs", type=int, default=100)
     parser.add_argument("--embedding-lr", type=float, default=0.01)
+    parser.add_argument("--scratch-epochs", type=int, default=200)
+    parser.add_argument("--scratch-lr", type=float, default=0.1)
+    parser.add_argument(
+        "--scratch-ratios", type=float, nargs="+", default=[0.25, 0.5, 1.0]
+    )
     parser.add_argument("--ssl-epochs", type=int, default=30)
     parser.add_argument("--ssl-lr", type=float, default=0.005)
     parser.add_argument("--pseudo-per-cls", type=int, default=4)

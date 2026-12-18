@@ -1,0 +1,3 @@
+method,ratio,labelled,unlabelled,best_epoch,val_accuracy,test_accuracy,train_seconds,source
+supervised,1.0,40000,0,176,0.733,0.7267,1850.2135561190007,"retrained in Lab 3 (Lab 1 recipe, 200 epochs, 40,000 labels)"
+supervised,1.0,40000,0,,0.7361,0.7323,,Lab 1 baseline (reference)

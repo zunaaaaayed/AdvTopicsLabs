@@ -1,0 +1,36 @@
+[
+  {
+    "method": "contrastive_scratch",
+    "ratio": 0.25,
+    "labelled": 10002,
+    "best_epoch": 29,
+    "train_seconds": 109.46223327200096,
+    "k_candidates": [
+      1,
+      3,
+      5,
+      7,
+      10,
+      15,
+      20,
+      30,
+      50
+    ],
+    "val_knn_accuracy": {
+      "1": 0.2334,
+      "3": 0.245,
+      "5": 0.2644,
+      "7": 0.2702,
+      "10": 0.2728,
+      "15": 0.2757,
+      "20": 0.279,
+      "30": 0.2748,
+      "50": 0.2682
+    },
+    "val_recall_at_1": 0.22869999706745148,
+    "selected_k": 20,
+    "val_knn_accuracy_selected": 0.279,
+    "test_knn_accuracy": 0.2761,
+    "test_recall_at_1": 0.22209998965263367
+  }
+]
